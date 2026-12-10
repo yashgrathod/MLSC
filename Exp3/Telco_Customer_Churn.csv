@@ -1,0 +1,2001 @@
+CustomerID,Gender,SeniorCitizen,Tenure,MonthlyCharges,Contract,InternetService,PaymentMethod,Churn
+8270-TOKHU,Female,0,49,102.11,Month-to-month,Fiber Optic,Electronic Check,No
+6734-ZSWKK,Male,0,35,54.78,Two Year,DSL,Credit Card,No
+9322-VUBXL,Male,0,23,73.97,One Year,Fiber Optic,Mailed Check,No
+7949-BUALZ,Female,0,61,78.17,Month-to-month,Fiber Optic,Credit Card,No
+7396-LYQJP,Male,1,55,74.75,Month-to-month,Fiber Optic,Electronic Check,Yes
+1189-OSLWT,Male,0,67,77.78,Month-to-month,Fiber Optic,Credit Card,No
+2528-CESGU,Male,0,8,18.25,Month-to-month,No,Electronic Check,Yes
+6393-DYNRZ,Female,0,40,50.94,One Year,DSL,Mailed Check,Yes
+8513-UBTOG,Male,0,59,81.36,Month-to-month,Fiber Optic,Credit Card,No
+1775-OCNQD,Female,0,32,45.08,Month-to-month,DSL,Credit Card,No
+2585-HDBFV,Female,0,7,46.68,One Year,DSL,Bank Transfer,No
+4843-VRZLB,Female,0,2,49.09,Month-to-month,DSL,Credit Card,Yes
+5297-DNPOH,Male,1,6,68.67,One Year,Fiber Optic,Electronic Check,No
+8629-WYHUP,Male,0,36,80.82,One Year,Fiber Optic,Electronic Check,Yes
+8916-ROUXZ,Male,0,32,31.36,Month-to-month,No,Bank Transfer,No
+5859-MIOMA,Female,0,45,92.58,One Year,Fiber Optic,Mailed Check,No
+9006-IXALH,Female,0,42,48.82,One Year,DSL,Credit Card,No
+6258-SQHCC,Male,1,53,68.33,Month-to-month,Fiber Optic,Electronic Check,No
+6892-JGZIG,Female,1,9,43.76,Month-to-month,DSL,Mailed Check,Yes
+9392-HLBAP,Male,0,49,61.28,Month-to-month,Fiber Optic,Electronic Check,No
+3454-XECLH,Male,1,2,53.73,Two Year,DSL,Electronic Check,No
+9154-CACEO,Male,0,67,20.28,One Year,DSL,Electronic Check,No
+4840-EZWNG,Male,1,11,87.3,Month-to-month,Fiber Optic,Credit Card,Yes
+7938-IOOZJ,Male,0,50,35.74,One Year,No,Bank Transfer,No
+8035-MSGQT,Male,0,35,39.83,Month-to-month,Fiber Optic,Bank Transfer,No
+6116-DEWGM,Male,0,15,37.3,One Year,No,Credit Card,No
+2678-KDMGS,Female,0,31,57.33,One Year,DSL,Electronic Check,No
+4157-BJMYU,Male,0,62,18.52,Month-to-month,No,Credit Card,No
+3693-LLTKZ,Female,0,28,60.7,Two Year,Fiber Optic,Electronic Check,No
+6592-GAAYY,Female,0,25,34.95,One Year,DSL,Credit Card,No
+6864-CGFHI,Male,0,25,35.9,One Year,DSL,Credit Card,No
+5413-EASJL,Female,0,1,60.79,Month-to-month,DSL,Credit Card,Yes
+1663-OVXIT,Female,1,59,69.61,Two Year,Fiber Optic,Bank Transfer,No
+6232-QZTLG,Female,0,69,55.86,Two Year,DSL,Credit Card,No
+8554-QEQXQ,Male,1,42,73.51,Month-to-month,Fiber Optic,Electronic Check,No
+1698-QBBVW,Male,0,34,22.66,Month-to-month,No,Mailed Check,No
+9164-AASBU,Male,0,66,26.14,Month-to-month,DSL,Electronic Check,No
+2707-ZFWDW,Male,0,18,61.24,One Year,Fiber Optic,Electronic Check,No
+1202-XQFXE,Male,0,5,90.52,One Year,Fiber Optic,Credit Card,Yes
+3931-BFVKP,Female,0,20,20.13,Month-to-month,No,Credit Card,No
+7287-AIFPC,Female,0,66,78.61,Two Year,Fiber Optic,Electronic Check,No
+1659-DSZCS,Male,0,62,96.68,Month-to-month,Fiber Optic,Mailed Check,No
+3911-GTIAH,Female,0,32,73.47,One Year,Fiber Optic,Mailed Check,Yes
+6759-GRHAK,Female,0,58,42.79,Month-to-month,DSL,Credit Card,No
+9155-YYRWJ,Female,0,50,59.47,Month-to-month,DSL,Bank Transfer,No
+1262-PZPYT,Female,0,38,75.15,Month-to-month,Fiber Optic,Credit Card,Yes
+3049-APLEE,Male,0,55,48.84,Month-to-month,DSL,Electronic Check,No
+8158-IICSP,Male,0,28,86.96,One Year,Fiber Optic,Bank Transfer,Yes
+3255-CTXVX,Male,0,22,45.0,One Year,DSL,Mailed Check,No
+2648-HDFHT,Female,0,43,84.45,Month-to-month,Fiber Optic,Mailed Check,No
+9445-CPYCY,Female,0,36,43.61,Month-to-month,DSL,Mailed Check,No
+3961-NRBVC,Male,0,52,33.77,Month-to-month,No,Electronic Check,No
+1956-IDADA,Male,0,36,27.06,One Year,No,Electronic Check,Yes
+5493-UPTXH,Female,0,28,42.3,One Year,DSL,Electronic Check,Yes
+2218-QAPLS,Male,0,58,45.89,Month-to-month,DSL,Bank Transfer,No
+4446-VNFFM,Male,0,36,45.67,One Year,Fiber Optic,Electronic Check,No
+9754-VHBUA,Female,0,70,59.33,Month-to-month,DSL,Bank Transfer,No
+8022-AEPSD,Female,0,9,59.94,Two Year,Fiber Optic,Credit Card,No
+5642-QQLNU,Male,0,21,32.17,Two Year,DSL,Credit Card,No
+2060-XQNUC,Female,0,64,18.25,One Year,No,Credit Card,No
+1699-ATUWA,Male,0,61,18.25,Two Year,No,Mailed Check,No
+4327-CRYJV,Female,0,40,80.61,Two Year,Fiber Optic,Electronic Check,No
+1569-CHNXR,Female,1,56,79.33,Two Year,Fiber Optic,Electronic Check,No
+8455-OVWBJ,Male,0,4,18.25,One Year,No,Credit Card,Yes
+2409-ZQHAI,Female,0,31,18.25,Month-to-month,No,Bank Transfer,No
+8343-GJWZC,Male,0,27,18.25,Month-to-month,No,Credit Card,No
+2841-YXMZG,Female,0,58,52.38,Month-to-month,DSL,Electronic Check,No
+8992-DMTAH,Male,0,25,25.88,One Year,DSL,Electronic Check,No
+7655-NPNLS,Female,0,69,70.09,Month-to-month,Fiber Optic,Credit Card,No
+7614-OBBWV,Female,0,70,56.65,Month-to-month,Fiber Optic,Mailed Check,No
+5146-YZVZZ,Male,0,5,54.22,Month-to-month,DSL,Mailed Check,Yes
+8509-QTJFO,Female,0,8,40.97,Month-to-month,DSL,Bank Transfer,Yes
+3491-EAHUL,Male,1,9,28.56,One Year,No,Bank Transfer,No
+1004-GDFMT,Female,0,15,36.99,Two Year,No,Mailed Check,No
+5142-CWHTP,Female,1,7,90.2,One Year,Fiber Optic,Bank Transfer,No
+5465-JSQXS,Male,1,72,18.25,One Year,No,Bank Transfer,No
+6177-WZEZU,Female,0,15,78.71,One Year,Fiber Optic,Mailed Check,Yes
+6949-WILUA,Female,0,37,35.46,Month-to-month,No,Credit Card,No
+2081-ZAOBV,Male,0,39,83.36,Month-to-month,Fiber Optic,Mailed Check,Yes
+1559-YHMUA,Female,0,6,54.54,Two Year,DSL,Electronic Check,No
+4343-GEVWC,Male,0,57,53.6,Month-to-month,Fiber Optic,Bank Transfer,No
+4147-ZPSEV,Male,0,19,83.17,Month-to-month,Fiber Optic,Mailed Check,Yes
+3744-NEOQN,Male,0,63,65.48,One Year,Fiber Optic,Electronic Check,No
+7617-PUGDA,Female,0,31,52.98,Month-to-month,DSL,Mailed Check,No
+8421-EWZJV,Female,0,10,29.71,Month-to-month,No,Electronic Check,Yes
+3849-TJZSZ,Male,0,67,52.08,Month-to-month,DSL,Mailed Check,No
+5611-PXPWB,Female,0,62,43.67,Month-to-month,DSL,Credit Card,No
+7303-TXLRC,Male,0,3,90.79,Month-to-month,Fiber Optic,Electronic Check,Yes
+3427-AASKE,Female,0,18,81.12,Month-to-month,Fiber Optic,Bank Transfer,Yes
+6387-CAAHJ,Male,0,25,78.86,One Year,Fiber Optic,Credit Card,Yes
+2066-LMLNB,Male,0,20,63.79,Two Year,Fiber Optic,Credit Card,No
+9945-CWQZH,Female,0,58,79.75,Month-to-month,Fiber Optic,Bank Transfer,No
+7748-ZJZBS,Male,0,50,98.74,Two Year,Fiber Optic,Mailed Check,No
+9808-GDZUR,Male,0,10,58.32,Month-to-month,Fiber Optic,Bank Transfer,Yes
+1412-XDYUY,Female,0,21,53.76,Month-to-month,DSL,Bank Transfer,Yes
+9867-JEIXC,Male,0,29,85.27,Month-to-month,Fiber Optic,Electronic Check,Yes
+2122-PDRQG,Male,1,10,42.71,One Year,No,Mailed Check,No
+3143-XWELQ,Female,0,13,53.71,Month-to-month,DSL,Electronic Check,Yes
+4766-MWYCI,Male,0,47,75.13,One Year,Fiber Optic,Bank Transfer,No
+6917-QQTPY,Male,0,23,27.07,One Year,No,Mailed Check,No
+2365-MSQDL,Male,0,50,71.78,Month-to-month,Fiber Optic,Electronic Check,No
+8400-SLIGN,Male,0,4,89.63,One Year,Fiber Optic,Bank Transfer,Yes
+3782-TSZOP,Male,0,67,18.25,Two Year,No,Electronic Check,No
+5980-ECLYT,Male,1,53,39.15,Month-to-month,DSL,Credit Card,No
+6588-DUWPY,Male,0,2,50.35,Month-to-month,DSL,Bank Transfer,Yes
+2062-MUJZG,Male,0,68,36.05,One Year,No,Mailed Check,No
+7541-ZECWK,Female,0,65,21.83,One Year,No,Mailed Check,No
+9010-ROLIJ,Male,0,57,65.61,Month-to-month,Fiber Optic,Credit Card,No
+1953-LQFGN,Male,0,70,72.47,Month-to-month,Fiber Optic,Credit Card,No
+2191-JIRZB,Female,0,7,18.25,Month-to-month,No,Bank Transfer,Yes
+2540-EFSHP,Male,0,19,71.15,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2365-TQGYM,Male,0,44,39.78,Month-to-month,DSL,Credit Card,No
+4141-SLVGJ,Male,1,63,39.78,Two Year,DSL,Mailed Check,No
+6977-SGCMM,Male,0,65,54.41,One Year,Fiber Optic,Bank Transfer,No
+5849-ZTHIG,Male,0,39,25.6,Month-to-month,No,Electronic Check,Yes
+4072-CMYQY,Male,0,26,30.1,One Year,No,Bank Transfer,No
+1823-AFUFZ,Female,0,44,39.98,Two Year,No,Bank Transfer,No
+4627-MMOUP,Female,1,12,32.32,Month-to-month,No,Electronic Check,Yes
+6348-DCSTY,Female,0,22,84.71,Month-to-month,Fiber Optic,Bank Transfer,Yes
+7190-IQNOA,Female,0,14,78.55,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9053-CPWYK,Female,0,30,53.85,One Year,Fiber Optic,Credit Card,No
+2353-PHFLX,Male,0,44,78.36,Month-to-month,Fiber Optic,Bank Transfer,No
+1667-UHZDZ,Male,0,38,76.35,Two Year,Fiber Optic,Credit Card,No
+4719-ZREID,Male,1,59,57.36,Month-to-month,DSL,Mailed Check,No
+4775-VQIAU,Male,0,42,28.81,Month-to-month,No,Mailed Check,No
+8891-MPMNC,Male,0,52,73.44,Month-to-month,Fiber Optic,Credit Card,No
+4324-FRSEO,Female,0,63,98.5,Month-to-month,Fiber Optic,Electronic Check,No
+1009-XRMEW,Female,0,61,85.18,One Year,Fiber Optic,Mailed Check,No
+2015-AVARO,Male,0,34,79.08,Two Year,Fiber Optic,Credit Card,No
+8449-YVQMA,Male,0,39,50.46,Month-to-month,DSL,Electronic Check,Yes
+2633-ICAUP,Male,1,41,22.73,Two Year,No,Electronic Check,No
+3000-EEFCU,Female,1,37,45.2,Two Year,DSL,Electronic Check,No
+8190-EUEJJ,Female,0,65,18.96,Month-to-month,DSL,Electronic Check,No
+5178-QUNIN,Male,0,32,64.02,One Year,Fiber Optic,Electronic Check,No
+3048-SMMDA,Female,0,8,68.51,Month-to-month,Fiber Optic,Mailed Check,Yes
+5976-HBHGZ,Male,1,18,27.41,One Year,No,Bank Transfer,Yes
+1249-BVVCR,Female,1,45,18.25,Month-to-month,No,Credit Card,No
+5363-AVLEY,Female,0,33,18.25,One Year,No,Mailed Check,No
+7544-POWOE,Male,0,5,37.21,Month-to-month,DSL,Mailed Check,Yes
+7996-NBKSG,Female,0,36,46.4,Two Year,DSL,Mailed Check,No
+7881-FRBRO,Female,0,23,80.44,Two Year,Fiber Optic,Mailed Check,No
+8002-SBTYF,Male,0,40,37.25,Month-to-month,DSL,Bank Transfer,Yes
+8648-XOWJS,Female,0,5,18.25,Month-to-month,No,Mailed Check,Yes
+3180-DJXQJ,Male,0,34,66.84,Month-to-month,Fiber Optic,Credit Card,No
+3832-TXEBF,Female,0,24,18.25,One Year,No,Electronic Check,Yes
+6569-MKKPK,Male,1,17,44.39,Month-to-month,DSL,Credit Card,Yes
+2906-OYWWP,Male,0,71,90.78,One Year,Fiber Optic,Credit Card,No
+7238-KVPHD,Female,0,22,62.85,Month-to-month,Fiber Optic,Mailed Check,No
+9472-CCRZS,Female,0,15,66.01,Month-to-month,DSL,Bank Transfer,Yes
+8570-UERJV,Male,0,15,60.19,Month-to-month,Fiber Optic,Credit Card,Yes
+7981-AEILZ,Female,0,25,86.46,Month-to-month,Fiber Optic,Electronic Check,Yes
+3593-QNZMI,Female,0,53,69.29,One Year,Fiber Optic,Electronic Check,No
+7937-YOYVO,Female,0,21,64.07,Two Year,Fiber Optic,Electronic Check,No
+7493-KPQZD,Male,0,66,60.8,Month-to-month,DSL,Bank Transfer,No
+2276-TOOXV,Male,0,32,75.98,Month-to-month,Fiber Optic,Mailed Check,Yes
+9717-ZWNXB,Male,0,21,45.52,Month-to-month,DSL,Electronic Check,No
+1364-ZNXSG,Female,0,68,41.68,One Year,DSL,Bank Transfer,No
+6122-OWNKO,Female,0,44,38.02,Month-to-month,DSL,Electronic Check,No
+2531-MRZFC,Male,0,66,42.88,One Year,DSL,Electronic Check,No
+2906-OYWEJ,Male,0,14,36.28,Two Year,Fiber Optic,Bank Transfer,No
+2062-YQGVZ,Female,0,15,22.76,Month-to-month,DSL,Electronic Check,Yes
+1125-LYQMT,Female,0,20,79.71,One Year,Fiber Optic,Credit Card,Yes
+7168-DJCIM,Female,1,34,89.19,Month-to-month,Fiber Optic,Electronic Check,Yes
+7371-OVBOH,Female,0,36,91.36,Month-to-month,Fiber Optic,Electronic Check,Yes
+7891-SJIEF,Male,0,9,18.25,Month-to-month,No,Bank Transfer,Yes
+3739-ZBXMF,Female,0,71,77.31,Month-to-month,Fiber Optic,Credit Card,No
+4812-YAUVU,Female,0,30,48.68,Month-to-month,Fiber Optic,Electronic Check,No
+2733-FWPDK,Male,0,63,18.25,Month-to-month,No,Credit Card,No
+4517-XWIWC,Male,0,35,84.88,Month-to-month,Fiber Optic,Mailed Check,Yes
+9434-HEDXF,Female,0,13,74.79,Month-to-month,Fiber Optic,Credit Card,Yes
+8489-TKDOF,Male,1,46,71.02,One Year,Fiber Optic,Electronic Check,Yes
+1117-QXFSY,Female,0,56,74.84,Two Year,Fiber Optic,Credit Card,No
+5289-OKHZS,Female,0,9,90.39,Month-to-month,Fiber Optic,Credit Card,Yes
+7316-LEFZV,Male,1,36,42.06,Month-to-month,DSL,Electronic Check,Yes
+9915-ATQLO,Male,0,3,45.87,Month-to-month,DSL,Mailed Check,Yes
+3048-ZNFEK,Female,0,19,63.23,Two Year,DSL,Mailed Check,No
+7988-KCAFR,Male,0,28,72.26,One Year,Fiber Optic,Mailed Check,Yes
+1009-EWJLB,Female,0,23,25.36,Month-to-month,DSL,Mailed Check,Yes
+3060-HBTAE,Female,0,7,91.42,Month-to-month,Fiber Optic,Credit Card,Yes
+3832-IKOXF,Female,0,14,87.19,Month-to-month,Fiber Optic,Credit Card,Yes
+4490-QELRN,Male,0,46,48.4,Month-to-month,Fiber Optic,Credit Card,No
+2908-XKIBL,Female,0,15,73.44,Two Year,Fiber Optic,Mailed Check,No
+9162-CAHVH,Female,0,67,21.73,Two Year,No,Credit Card,No
+7413-CUEES,Female,0,15,91.42,Month-to-month,Fiber Optic,Electronic Check,Yes
+8546-NZDYM,Male,0,51,74.83,Month-to-month,Fiber Optic,Bank Transfer,No
+2065-YRHHG,Female,1,8,23.99,Month-to-month,No,Mailed Check,Yes
+7943-SFAWO,Female,0,69,77.36,Month-to-month,Fiber Optic,Electronic Check,Yes
+3712-QAOWB,Female,0,62,69.41,Two Year,Fiber Optic,Credit Card,No
+2997-UHHSG,Male,0,51,60.57,Month-to-month,DSL,Mailed Check,No
+2970-FFCGS,Female,0,63,65.49,Month-to-month,Fiber Optic,Credit Card,No
+9135-JTOOA,Female,0,68,18.25,Month-to-month,No,Mailed Check,No
+9669-GDFYA,Male,0,16,74.93,Two Year,Fiber Optic,Credit Card,No
+1950-ADVBJ,Male,1,24,58.94,One Year,Fiber Optic,Electronic Check,Yes
+5612-JAVFM,Female,1,6,96.18,Month-to-month,Fiber Optic,Mailed Check,Yes
+8326-ODMXT,Female,1,57,21.99,Month-to-month,No,Electronic Check,No
+8863-OHEOD,Female,1,31,54.9,Month-to-month,DSL,Bank Transfer,No
+3891-MBSSD,Male,0,6,63.51,Two Year,Fiber Optic,Electronic Check,No
+1793-KETKJ,Male,0,29,53.54,Month-to-month,DSL,Electronic Check,No
+7166-OZNKL,Female,1,67,84.56,Month-to-month,Fiber Optic,Bank Transfer,No
+8783-RYAOH,Male,0,3,86.29,Month-to-month,Fiber Optic,Bank Transfer,Yes
+1827-KLLDP,Female,1,28,67.86,One Year,DSL,Credit Card,No
+4876-HJQZI,Female,0,48,68.3,Month-to-month,Fiber Optic,Mailed Check,No
+6109-SNHIV,Male,0,10,72.76,Month-to-month,Fiber Optic,Electronic Check,Yes
+2792-NEUZN,Female,0,33,34.86,One Year,DSL,Electronic Check,No
+4030-YAVWS,Male,1,67,73.85,One Year,Fiber Optic,Credit Card,No
+6031-OUOIU,Male,0,69,52.97,One Year,DSL,Credit Card,No
+9393-TYUZI,Female,0,12,82.32,Two Year,Fiber Optic,Mailed Check,No
+8970-TYZKF,Male,0,57,94.69,Month-to-month,Fiber Optic,Electronic Check,No
+9577-GRBQK,Female,0,44,80.88,Month-to-month,Fiber Optic,Mailed Check,No
+5971-SVXYG,Male,0,13,75.01,Two Year,Fiber Optic,Bank Transfer,No
+6299-FUXAQ,Female,0,24,61.9,Month-to-month,Fiber Optic,Credit Card,Yes
+5380-KVZRU,Female,0,44,55.4,One Year,DSL,Electronic Check,No
+1966-QTIQT,Female,0,57,20.12,One Year,No,Bank Transfer,No
+4701-VHQGA,Male,0,16,85.67,Month-to-month,Fiber Optic,Electronic Check,Yes
+2759-MWSXS,Female,0,21,39.9,Month-to-month,DSL,Electronic Check,No
+3079-QMPHS,Male,0,51,36.41,One Year,No,Bank Transfer,No
+3065-ANSOR,Male,0,21,49.64,Two Year,DSL,Mailed Check,No
+7645-QRFSD,Male,1,60,86.91,One Year,Fiber Optic,Credit Card,Yes
+7016-HWGCJ,Male,0,51,79.63,Month-to-month,Fiber Optic,Credit Card,Yes
+2481-SNBAW,Male,0,21,63.9,Month-to-month,Fiber Optic,Bank Transfer,No
+1054-RGHAY,Female,0,6,18.25,Month-to-month,No,Bank Transfer,Yes
+6954-XWHVY,Male,0,65,59.64,Month-to-month,Fiber Optic,Mailed Check,No
+4310-ECSAO,Female,0,58,47.22,Month-to-month,DSL,Bank Transfer,No
+8970-XNXNK,Female,0,6,18.25,Two Year,No,Electronic Check,No
+5547-TEVUN,Male,0,65,25.53,One Year,No,Electronic Check,No
+1822-PRGJG,Female,0,34,31.57,One Year,Fiber Optic,Credit Card,No
+3198-USPSD,Female,0,56,84.72,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2308-RBAOE,Male,0,3,31.76,Month-to-month,DSL,Electronic Check,Yes
+7035-KJBCW,Female,0,42,63.55,Two Year,Fiber Optic,Mailed Check,No
+5491-TEEFI,Male,0,62,61.46,Month-to-month,DSL,Credit Card,No
+8083-CTZVL,Male,0,6,48.84,Month-to-month,DSL,Credit Card,Yes
+3679-NWQRS,Male,1,6,85.16,Month-to-month,Fiber Optic,Electronic Check,Yes
+3573-IHBMY,Female,0,63,32.94,Two Year,DSL,Bank Transfer,No
+8368-VVKND,Female,0,20,56.54,Two Year,DSL,Mailed Check,No
+7809-ZMBWE,Female,0,21,73.35,Month-to-month,Fiber Optic,Mailed Check,Yes
+1074-FRUJD,Female,1,2,46.41,Two Year,DSL,Electronic Check,Yes
+9232-FBQEY,Male,0,56,62.88,Month-to-month,DSL,Electronic Check,No
+8141-ZLWUJ,Male,0,10,31.05,Month-to-month,DSL,Bank Transfer,Yes
+1341-UYFHB,Female,0,70,55.96,Two Year,DSL,Bank Transfer,No
+7136-UGJMQ,Male,1,23,79.62,Two Year,Fiber Optic,Credit Card,No
+3969-UZNBV,Female,0,30,19.44,One Year,No,Mailed Check,No
+2386-ASUDS,Male,1,37,61.87,One Year,Fiber Optic,Bank Transfer,No
+5124-UKHKD,Male,0,55,72.31,Two Year,Fiber Optic,Electronic Check,No
+9378-GHCVB,Male,0,49,35.18,One Year,DSL,Mailed Check,No
+5150-OXVVE,Male,0,34,59.24,Two Year,DSL,Electronic Check,No
+8479-AZDOT,Male,0,44,46.1,One Year,DSL,Mailed Check,No
+2762-TKQMK,Female,1,22,66.88,Two Year,Fiber Optic,Credit Card,No
+1481-IZBUI,Female,0,31,57.75,Two Year,Fiber Optic,Mailed Check,No
+3343-QAYKH,Male,0,7,69.44,Month-to-month,Fiber Optic,Electronic Check,Yes
+7185-YGCCR,Female,0,21,89.83,Two Year,Fiber Optic,Electronic Check,No
+2252-LLSFB,Male,0,16,46.34,Month-to-month,DSL,Bank Transfer,Yes
+7667-SELQQ,Male,0,20,72.84,Month-to-month,Fiber Optic,Bank Transfer,Yes
+1329-YWQOL,Male,0,43,95.38,One Year,Fiber Optic,Electronic Check,Yes
+2341-PXSHU,Male,0,44,70.03,Month-to-month,Fiber Optic,Mailed Check,No
+2750-EVPFH,Female,0,47,65.3,Month-to-month,Fiber Optic,Mailed Check,No
+7609-YLOZI,Male,0,19,79.85,Two Year,Fiber Optic,Credit Card,No
+9044-ZOJPG,Female,0,48,27.03,Month-to-month,No,Electronic Check,No
+9592-WZUVZ,Male,0,69,18.25,Month-to-month,No,Credit Card,No
+1390-NOUGI,Male,0,11,65.43,Two Year,Fiber Optic,Credit Card,No
+9007-RWRTG,Female,0,29,92.36,Month-to-month,Fiber Optic,Bank Transfer,Yes
+4042-RJGQN,Male,0,45,39.8,Month-to-month,DSL,Mailed Check,No
+4223-CLMBC,Male,0,68,18.25,Month-to-month,No,Electronic Check,No
+3983-ZWWLG,Female,0,36,77.31,Month-to-month,Fiber Optic,Electronic Check,Yes
+8694-XQDVY,Female,1,48,55.74,One Year,DSL,Electronic Check,No
+8564-RAPMJ,Female,0,15,72.71,Two Year,Fiber Optic,Mailed Check,No
+9502-CJBWM,Male,1,44,51.45,Month-to-month,DSL,Credit Card,No
+4810-GNTQU,Male,0,67,62.43,Two Year,Fiber Optic,Electronic Check,No
+1271-XLOYJ,Female,1,40,82.54,Month-to-month,Fiber Optic,Electronic Check,Yes
+8069-YGTEA,Female,0,14,33.54,Month-to-month,DSL,Electronic Check,Yes
+4760-CMNXR,Male,0,63,48.66,One Year,DSL,Electronic Check,No
+7467-REYPA,Male,0,51,31.21,One Year,No,Bank Transfer,No
+9173-OIOQY,Female,0,58,76.18,One Year,Fiber Optic,Electronic Check,Yes
+8511-DLZEE,Female,1,15,18.25,Month-to-month,No,Electronic Check,Yes
+5805-GXNXK,Female,0,65,60.7,Month-to-month,Fiber Optic,Mailed Check,No
+2868-BYGTD,Female,0,55,94.12,Month-to-month,Fiber Optic,Bank Transfer,No
+6690-HTVUS,Male,1,10,65.78,Month-to-month,Fiber Optic,Credit Card,Yes
+4564-NJKBY,Male,0,42,54.18,One Year,DSL,Electronic Check,No
+3265-IQZCX,Male,0,11,46.42,Month-to-month,DSL,Bank Transfer,Yes
+4845-EEVOW,Male,0,16,32.95,One Year,DSL,Bank Transfer,No
+3736-ICTZQ,Female,1,19,38.61,Month-to-month,DSL,Electronic Check,Yes
+8657-CRRQX,Male,0,31,42.4,Month-to-month,No,Electronic Check,No
+9194-CFMXO,Female,0,53,86.88,Month-to-month,DSL,Mailed Check,No
+5675-NEBKI,Male,0,8,71.19,Month-to-month,Fiber Optic,Mailed Check,Yes
+8490-ICYBL,Male,0,24,70.36,Two Year,Fiber Optic,Electronic Check,No
+1954-BXOFH,Male,0,8,25.34,Month-to-month,DSL,Electronic Check,Yes
+6370-EPZRF,Female,1,48,55.2,Month-to-month,Fiber Optic,Mailed Check,No
+9228-PMEMQ,Male,1,30,34.71,Two Year,DSL,Electronic Check,No
+6233-HMSZC,Female,0,58,69.66,One Year,Fiber Optic,Credit Card,No
+2591-HBHMM,Female,0,55,44.69,Month-to-month,DSL,Mailed Check,No
+2312-FXSPH,Male,0,62,83.28,Month-to-month,Fiber Optic,Mailed Check,No
+3139-APIMK,Female,0,48,77.65,One Year,Fiber Optic,Bank Transfer,No
+3604-YUJDF,Male,0,4,30.48,Two Year,No,Electronic Check,No
+5795-GEKMZ,Female,1,37,18.25,Two Year,No,Electronic Check,No
+3808-SWJJK,Male,1,8,74.15,Month-to-month,Fiber Optic,Mailed Check,Yes
+4741-GRDBN,Female,0,1,70.63,Two Year,Fiber Optic,Mailed Check,No
+9780-LGBMN,Female,0,70,59.8,Month-to-month,Fiber Optic,Credit Card,No
+2136-IQHBX,Male,0,47,51.31,Month-to-month,Fiber Optic,Credit Card,No
+2007-FSGJI,Male,0,5,18.25,Two Year,No,Credit Card,No
+2435-OEVDT,Male,0,50,18.25,Month-to-month,DSL,Credit Card,No
+2887-DRDQL,Male,1,24,61.41,Month-to-month,Fiber Optic,Mailed Check,No
+9073-VAVZX,Female,1,47,81.54,Month-to-month,Fiber Optic,Credit Card,Yes
+7353-RNOLD,Female,0,18,77.16,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9954-CTLGK,Female,1,28,45.26,One Year,DSL,Electronic Check,No
+8813-OOSKZ,Female,0,5,89.17,One Year,Fiber Optic,Credit Card,Yes
+4356-DQCMI,Male,0,30,66.26,Month-to-month,Fiber Optic,Bank Transfer,Yes
+1038-OWKTB,Female,0,1,30.18,Month-to-month,No,Electronic Check,Yes
+4155-VKCQL,Male,0,46,65.31,Two Year,Fiber Optic,Mailed Check,No
+1988-UOPET,Female,1,69,48.33,Two Year,DSL,Credit Card,No
+2682-YECAZ,Male,0,31,46.84,Month-to-month,DSL,Mailed Check,No
+1933-OBCQY,Male,0,70,47.49,Two Year,DSL,Electronic Check,No
+1791-LROLP,Male,0,56,70.36,One Year,Fiber Optic,Credit Card,No
+4610-HNYQU,Male,0,28,78.83,Month-to-month,Fiber Optic,Electronic Check,Yes
+9711-ONRTG,Male,0,16,49.77,Month-to-month,DSL,Mailed Check,Yes
+1959-LUXZC,Female,0,54,57.83,Month-to-month,Fiber Optic,Electronic Check,No
+8725-OYNGQ,Male,0,53,85.18,One Year,Fiber Optic,Credit Card,No
+2875-DIFPY,Female,0,12,30.17,Month-to-month,DSL,Mailed Check,Yes
+8099-VVUUB,Female,0,20,34.47,Month-to-month,DSL,Bank Transfer,No
+6463-HKMQH,Male,0,34,24.9,Month-to-month,No,Mailed Check,Yes
+9465-RNOFK,Female,0,53,82.17,Two Year,Fiber Optic,Mailed Check,No
+6420-YAFIH,Female,0,64,77.64,Month-to-month,Fiber Optic,Electronic Check,No
+1778-VSXIQ,Female,1,23,78.91,Two Year,Fiber Optic,Electronic Check,Yes
+7731-YNOPV,Male,0,27,61.36,Two Year,Fiber Optic,Electronic Check,No
+3720-JHRAB,Male,0,17,68.72,Month-to-month,Fiber Optic,Electronic Check,Yes
+7368-AIMAM,Male,0,48,50.4,Month-to-month,Fiber Optic,Mailed Check,No
+8833-VGBFG,Male,0,21,18.25,Month-to-month,No,Mailed Check,Yes
+1089-NZROB,Female,0,50,18.25,Two Year,No,Electronic Check,No
+1105-WLQHK,Female,0,40,75.16,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9508-CFIFI,Female,0,3,73.27,Month-to-month,DSL,Bank Transfer,Yes
+1552-RLHHR,Female,0,17,84.12,Month-to-month,Fiber Optic,Electronic Check,Yes
+4389-TOGKT,Female,0,61,48.06,Month-to-month,Fiber Optic,Bank Transfer,No
+1207-DFZVZ,Female,0,50,56.79,Two Year,Fiber Optic,Electronic Check,No
+1894-CIJNK,Male,0,6,29.41,One Year,DSL,Bank Transfer,No
+8179-WLMYM,Female,0,28,23.94,Two Year,DSL,Credit Card,No
+2266-ZSWND,Female,0,72,71.61,Month-to-month,Fiber Optic,Credit Card,No
+5780-HWUWS,Female,0,55,47.75,Month-to-month,DSL,Electronic Check,No
+8979-RFRSV,Male,0,58,59.48,Two Year,Fiber Optic,Mailed Check,No
+5644-XICJS,Female,0,45,72.32,Month-to-month,Fiber Optic,Credit Card,No
+7236-VOAGL,Female,0,72,77.64,Two Year,Fiber Optic,Mailed Check,No
+8005-UZXTE,Male,0,19,53.39,Month-to-month,DSL,Bank Transfer,Yes
+4453-TXRQS,Female,0,29,46.87,Month-to-month,DSL,Mailed Check,Yes
+5703-IDZUB,Male,0,23,48.96,One Year,DSL,Mailed Check,No
+6631-DBOBD,Male,0,32,44.55,Two Year,DSL,Bank Transfer,No
+2394-ZVLCM,Female,0,10,62.83,Two Year,Fiber Optic,Bank Transfer,No
+1529-HUOAC,Female,0,49,65.45,Month-to-month,Fiber Optic,Mailed Check,No
+4591-DPWJL,Male,0,65,29.13,Month-to-month,DSL,Credit Card,No
+1525-NBWEE,Female,0,29,62.98,One Year,DSL,Mailed Check,No
+5648-VONXG,Female,0,59,27.37,One Year,DSL,Mailed Check,No
+4155-BGFQY,Male,0,45,33.43,One Year,No,Credit Card,No
+9219-BCEEA,Male,0,67,57.49,Month-to-month,Fiber Optic,Electronic Check,No
+6543-LXDMW,Female,0,51,31.21,Two Year,No,Electronic Check,No
+4374-KJCVN,Male,0,11,33.67,One Year,No,Mailed Check,No
+6724-JLIAE,Female,0,6,88.82,Two Year,Fiber Optic,Electronic Check,No
+6895-KLAYV,Female,0,67,62.5,Month-to-month,Fiber Optic,Electronic Check,No
+7099-YKEOE,Female,0,62,46.97,Month-to-month,DSL,Credit Card,No
+4568-XLXOO,Female,0,5,67.79,Two Year,Fiber Optic,Credit Card,No
+2925-LTRNB,Male,0,9,34.36,One Year,DSL,Electronic Check,No
+1968-ETZAW,Female,1,28,22.53,Two Year,No,Electronic Check,No
+2058-FEUEA,Male,0,38,54.77,Two Year,DSL,Bank Transfer,No
+2229-LJTUR,Female,0,43,67.86,One Year,Fiber Optic,Electronic Check,No
+2239-KBYRY,Female,1,21,48.95,Month-to-month,DSL,Credit Card,No
+6342-XOKRW,Male,0,62,18.25,Month-to-month,No,Electronic Check,No
+8595-FTWMT,Female,0,46,32.48,Month-to-month,DSL,Mailed Check,No
+2969-JWHRU,Male,0,70,71.11,Month-to-month,Fiber Optic,Mailed Check,Yes
+9320-WHFEO,Male,0,38,71.83,Month-to-month,Fiber Optic,Credit Card,Yes
+2198-BAWWZ,Female,0,49,83.01,Month-to-month,Fiber Optic,Electronic Check,No
+7089-RRQZH,Female,0,39,59.98,Month-to-month,Fiber Optic,Bank Transfer,No
+1302-HQLHY,Female,0,71,47.9,Month-to-month,No,Bank Transfer,No
+5909-DAASP,Female,0,30,23.49,Month-to-month,DSL,Electronic Check,No
+4124-PEIZB,Male,0,21,24.74,Month-to-month,No,Mailed Check,No
+6105-FIAIY,Female,1,1,71.58,Month-to-month,Fiber Optic,Bank Transfer,Yes
+7924-IUMIK,Female,1,32,18.25,One Year,No,Mailed Check,Yes
+4173-NDFSF,Female,1,8,72.9,Month-to-month,Fiber Optic,Electronic Check,Yes
+4553-RMIWS,Female,0,69,83.07,Month-to-month,Fiber Optic,Electronic Check,No
+2388-KAXVG,Female,1,30,31.93,One Year,No,Mailed Check,Yes
+3772-OALZG,Male,0,8,72.39,Two Year,Fiber Optic,Credit Card,No
+3190-USYAQ,Female,0,19,78.98,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9927-QCLFZ,Male,0,59,29.04,One Year,DSL,Bank Transfer,No
+8010-HNNJB,Female,1,55,42.79,Two Year,DSL,Electronic Check,No
+3989-ICUZH,Female,0,30,79.73,Two Year,Fiber Optic,Credit Card,No
+3863-BFUZY,Female,0,36,47.6,Month-to-month,Fiber Optic,Electronic Check,No
+1011-EBPEO,Male,0,55,75.97,One Year,Fiber Optic,Credit Card,No
+9234-PWFNR,Female,0,44,42.98,Month-to-month,DSL,Credit Card,No
+7570-MUWKW,Male,0,27,90.24,One Year,Fiber Optic,Mailed Check,Yes
+5431-OUOYD,Male,0,54,77.01,Two Year,Fiber Optic,Bank Transfer,No
+9906-SODUM,Female,0,48,80.76,Month-to-month,Fiber Optic,Electronic Check,Yes
+5882-BNDPU,Male,0,30,18.74,Two Year,No,Credit Card,No
+4610-OCHPJ,Female,0,39,82.58,Month-to-month,Fiber Optic,Electronic Check,Yes
+6539-RBQMD,Female,0,13,51.75,Two Year,DSL,Electronic Check,No
+3137-YKGLJ,Male,0,16,18.25,One Year,No,Electronic Check,Yes
+8052-GXQJJ,Female,0,44,78.73,Month-to-month,Fiber Optic,Bank Transfer,No
+6047-DTDVG,Female,0,71,89.19,One Year,Fiber Optic,Electronic Check,No
+6291-XMJOM,Male,0,27,56.81,Month-to-month,DSL,Bank Transfer,No
+8285-UVIZI,Male,0,45,75.33,Month-to-month,Fiber Optic,Mailed Check,No
+1009-XZYJH,Male,0,35,48.86,Two Year,DSL,Credit Card,No
+7295-PQZED,Male,0,28,85.98,Month-to-month,Fiber Optic,Electronic Check,Yes
+7807-SDGJY,Male,0,7,31.33,One Year,DSL,Electronic Check,No
+1145-SDJAW,Male,1,62,50.69,Month-to-month,DSL,Credit Card,No
+1482-LBAWU,Female,0,51,21.35,Month-to-month,DSL,Mailed Check,No
+9853-PEOCG,Male,0,46,55.35,Two Year,DSL,Electronic Check,No
+8327-KJINM,Male,0,20,40.38,Month-to-month,DSL,Mailed Check,No
+7652-YYBCG,Female,1,38,73.96,One Year,Fiber Optic,Bank Transfer,Yes
+7780-GIQKG,Female,0,61,38.34,One Year,DSL,Bank Transfer,No
+3349-SDZFJ,Male,0,32,74.51,One Year,Fiber Optic,Mailed Check,Yes
+7764-NDHEA,Male,0,26,48.06,Two Year,DSL,Credit Card,No
+8843-CIHAF,Female,0,58,31.05,One Year,No,Mailed Check,No
+3472-GDMQB,Male,0,39,37.59,Month-to-month,No,Bank Transfer,No
+6051-ELUHF,Male,0,20,45.58,Two Year,DSL,Bank Transfer,No
+2735-RCVLZ,Female,0,50,55.06,Month-to-month,Fiber Optic,Credit Card,No
+8426-VFBWL,Male,0,52,60.67,Month-to-month,DSL,Electronic Check,No
+3817-FQCBW,Female,0,22,18.25,Two Year,No,Credit Card,No
+5211-HVLZD,Male,0,53,69.93,One Year,Fiber Optic,Electronic Check,No
+4374-YWPJY,Female,0,66,39.12,Two Year,DSL,Electronic Check,No
+4083-QPLHT,Female,1,43,45.14,One Year,DSL,Bank Transfer,No
+2679-MWSHV,Female,0,23,29.84,Two Year,DSL,Credit Card,No
+7099-HXLAY,Male,0,64,59.26,Two Year,Fiber Optic,Mailed Check,No
+1285-UTFVR,Female,0,9,74.74,Month-to-month,Fiber Optic,Bank Transfer,Yes
+5895-AUPLF,Male,0,7,65.43,Month-to-month,Fiber Optic,Credit Card,Yes
+3785-NDAWR,Female,1,41,91.15,Month-to-month,Fiber Optic,Electronic Check,No
+3408-UBYIA,Female,0,54,38.39,One Year,DSL,Mailed Check,No
+6962-CTWZD,Female,0,65,32.66,Month-to-month,DSL,Bank Transfer,No
+5406-FCVKO,Male,1,2,65.06,Month-to-month,DSL,Credit Card,Yes
+5437-ETJLO,Male,0,4,27.64,Month-to-month,No,Mailed Check,Yes
+1560-JFRMC,Female,1,32,77.6,Two Year,DSL,Electronic Check,No
+8629-FCPGT,Male,0,2,51.93,One Year,Fiber Optic,Bank Transfer,Yes
+8693-IOUCB,Male,1,64,47.49,Month-to-month,DSL,Mailed Check,No
+8002-BCRNT,Male,0,14,50.83,Month-to-month,DSL,Electronic Check,Yes
+7097-JYBYV,Female,0,20,75.33,Month-to-month,Fiber Optic,Credit Card,Yes
+5259-NANPV,Male,1,49,70.66,Month-to-month,Fiber Optic,Mailed Check,No
+9429-TCCIF,Female,0,8,89.95,Month-to-month,Fiber Optic,Electronic Check,Yes
+2048-MUBHU,Female,0,63,80.6,Two Year,Fiber Optic,Mailed Check,No
+8137-DYODM,Female,0,46,54.73,Two Year,Fiber Optic,Mailed Check,No
+8179-MNTRF,Male,0,21,34.57,Month-to-month,DSL,Credit Card,No
+3719-KBWSS,Female,0,32,61.03,Month-to-month,Fiber Optic,Electronic Check,No
+7488-BKRXO,Male,1,8,73.55,Month-to-month,Fiber Optic,Electronic Check,Yes
+9648-WSICU,Male,0,16,56.39,Month-to-month,DSL,Electronic Check,Yes
+6448-NSGPP,Female,0,40,70.45,Month-to-month,Fiber Optic,Mailed Check,Yes
+7907-ADDGH,Female,0,27,41.96,Month-to-month,DSL,Mailed Check,Yes
+7928-EGTTD,Female,0,18,33.25,Month-to-month,DSL,Credit Card,No
+5517-GRETC,Male,0,35,84.14,One Year,Fiber Optic,Bank Transfer,Yes
+2549-GEVEW,Male,0,52,36.79,One Year,No,Electronic Check,No
+5481-UVFOU,Female,0,15,21.61,One Year,No,Credit Card,No
+7793-WZXGE,Female,0,63,63.96,Month-to-month,DSL,Credit Card,No
+7356-ZRMUU,Male,0,53,68.47,Two Year,Fiber Optic,Mailed Check,No
+3385-EMDQC,Male,0,66,58.24,Two Year,Fiber Optic,Credit Card,No
+5592-KUTWU,Female,0,31,54.65,Month-to-month,DSL,Mailed Check,No
+8961-DBTPR,Male,0,61,73.85,Month-to-month,Fiber Optic,Credit Card,No
+5839-CITFJ,Male,0,64,68.03,Month-to-month,Fiber Optic,Credit Card,No
+7164-JMQIQ,Male,0,34,22.92,Month-to-month,No,Bank Transfer,No
+4191-IIABP,Male,1,55,25.99,Month-to-month,DSL,Mailed Check,No
+7172-AJRZH,Male,0,59,24.02,One Year,DSL,Credit Card,No
+9980-KWBHV,Male,0,3,23.11,Month-to-month,No,Bank Transfer,Yes
+3247-QOQWX,Female,0,17,80.21,Month-to-month,Fiber Optic,Electronic Check,Yes
+8340-SELAW,Male,0,46,38.73,Month-to-month,No,Electronic Check,No
+5940-HYWKA,Female,1,38,55.64,Two Year,DSL,Bank Transfer,No
+8788-SXCXQ,Female,0,35,82.62,Month-to-month,Fiber Optic,Electronic Check,Yes
+2668-TUHZN,Male,0,1,90.25,One Year,Fiber Optic,Electronic Check,Yes
+5531-OSGSS,Female,0,29,50.88,Month-to-month,DSL,Bank Transfer,No
+9964-VHJFO,Female,0,4,70.87,Month-to-month,Fiber Optic,Electronic Check,Yes
+7511-QHHYI,Female,0,61,85.95,One Year,Fiber Optic,Mailed Check,No
+4009-ORCQD,Male,0,17,55.51,Month-to-month,DSL,Bank Transfer,Yes
+7979-NIIYZ,Female,1,28,44.91,Month-to-month,DSL,Credit Card,No
+5285-RJUDL,Male,1,50,60.6,Month-to-month,Fiber Optic,Electronic Check,No
+6978-HBVMU,Female,0,8,53.58,One Year,Fiber Optic,Electronic Check,No
+7303-PBKJO,Female,0,34,32.11,One Year,No,Bank Transfer,No
+8569-WIYHN,Female,0,59,50.74,Month-to-month,DSL,Mailed Check,No
+7267-ZYRVT,Female,1,18,52.43,One Year,DSL,Credit Card,No
+3461-TULSN,Male,1,59,32.56,Month-to-month,No,Electronic Check,No
+3160-XUCZW,Female,0,27,18.25,One Year,No,Credit Card,No
+1038-QLIOR,Female,0,16,22.48,Month-to-month,DSL,Electronic Check,Yes
+3196-MUHNH,Male,0,10,81.19,One Year,Fiber Optic,Mailed Check,Yes
+7381-GWLKV,Male,0,22,59.37,Two Year,DSL,Mailed Check,No
+9853-KYVMR,Male,0,16,49.22,Two Year,DSL,Bank Transfer,No
+5558-TROSW,Female,0,12,27.16,Month-to-month,DSL,Credit Card,Yes
+5183-LMVKE,Male,0,51,47.89,Two Year,DSL,Mailed Check,No
+2724-AXCVS,Male,0,1,18.25,Month-to-month,No,Credit Card,Yes
+1022-GLOYE,Male,0,27,56.49,Two Year,Fiber Optic,Credit Card,No
+7279-JZPHA,Male,0,67,21.91,Month-to-month,No,Mailed Check,No
+6995-ECADH,Male,0,12,76.95,Month-to-month,Fiber Optic,Credit Card,Yes
+6343-JBKYJ,Male,0,30,73.82,Month-to-month,Fiber Optic,Credit Card,No
+2428-NGBIP,Female,0,9,80.26,Month-to-month,Fiber Optic,Mailed Check,Yes
+6132-ITDVJ,Male,0,53,18.25,One Year,No,Credit Card,No
+3649-ZVLQN,Female,0,61,76.03,Two Year,Fiber Optic,Credit Card,No
+2037-YBUYT,Male,0,54,69.18,One Year,Fiber Optic,Electronic Check,No
+3634-PSWFX,Male,0,37,18.98,One Year,No,Bank Transfer,Yes
+8378-EZDOD,Male,0,65,48.22,One Year,DSL,Electronic Check,No
+2929-XVCZE,Female,0,42,87.72,Month-to-month,Fiber Optic,Bank Transfer,No
+8909-UVHGU,Male,0,49,25.51,Month-to-month,No,Bank Transfer,No
+6891-YMTQW,Male,0,4,29.49,Month-to-month,No,Mailed Check,Yes
+3563-NCXEP,Male,0,64,45.12,Month-to-month,DSL,Credit Card,No
+7841-WTDXX,Male,0,51,80.85,Month-to-month,Fiber Optic,Credit Card,No
+1161-RSSQN,Female,0,72,87.41,Month-to-month,Fiber Optic,Electronic Check,No
+7354-VXMLZ,Female,0,60,67.55,Month-to-month,DSL,Mailed Check,No
+6093-UDSPM,Female,0,31,89.53,Month-to-month,Fiber Optic,Credit Card,No
+6469-WQWAR,Female,0,72,44.34,Two Year,DSL,Credit Card,No
+1830-TQOKY,Female,0,58,58.74,Month-to-month,DSL,Electronic Check,No
+2019-VMAQF,Male,1,4,81.59,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2283-TPOOF,Male,0,22,67.71,One Year,Fiber Optic,Credit Card,No
+3125-KGIZP,Male,0,3,81.75,Month-to-month,Fiber Optic,Credit Card,Yes
+6624-TJRCM,Female,0,47,61.46,Month-to-month,Fiber Optic,Mailed Check,No
+7397-VMFQM,Male,1,38,51.77,Month-to-month,DSL,Mailed Check,No
+3610-USJCN,Female,0,33,66.02,Month-to-month,DSL,Mailed Check,No
+6017-SEETQ,Male,0,48,54.87,Month-to-month,DSL,Credit Card,No
+9895-EDFZD,Female,1,65,59.36,Month-to-month,DSL,Mailed Check,No
+8462-RCAXY,Male,0,26,70.46,One Year,Fiber Optic,Mailed Check,Yes
+1685-LYTXY,Male,0,8,80.77,One Year,Fiber Optic,Electronic Check,Yes
+7868-XLJVG,Male,0,50,53.38,Month-to-month,DSL,Bank Transfer,No
+1162-WNXJP,Male,0,38,41.34,Month-to-month,DSL,Electronic Check,No
+3014-JYMFL,Female,0,10,83.2,Month-to-month,Fiber Optic,Electronic Check,Yes
+6347-XKTRZ,Male,0,42,50.46,Two Year,DSL,Electronic Check,No
+1874-YUDRA,Male,0,37,30.34,Month-to-month,No,Electronic Check,No
+1671-XKTXO,Male,0,26,62.64,One Year,Fiber Optic,Credit Card,No
+7342-UJZLX,Female,0,12,60.31,One Year,DSL,Bank Transfer,No
+7285-YEZUR,Male,0,49,50.41,Month-to-month,DSL,Electronic Check,No
+4670-ZEXQS,Male,0,14,73.58,Month-to-month,Fiber Optic,Credit Card,Yes
+9562-YULYI,Male,0,46,43.87,Month-to-month,DSL,Mailed Check,No
+7304-RUDJY,Male,0,35,44.53,Month-to-month,DSL,Mailed Check,Yes
+1597-WAQXB,Male,0,29,35.05,Month-to-month,DSL,Credit Card,No
+7171-ZKIGV,Female,0,12,89.27,Month-to-month,Fiber Optic,Bank Transfer,Yes
+5624-BFNFB,Female,0,44,86.56,Month-to-month,Fiber Optic,Electronic Check,No
+4648-JUEBV,Female,0,66,57.36,Month-to-month,DSL,Electronic Check,No
+4137-JBPPS,Male,0,2,93.16,Two Year,Fiber Optic,Electronic Check,Yes
+4750-VLXOH,Female,1,59,77.28,Month-to-month,Fiber Optic,Bank Transfer,No
+6413-JCSQG,Male,0,17,55.13,Two Year,Fiber Optic,Mailed Check,No
+3324-TZDNT,Male,0,10,52.55,Two Year,DSL,Electronic Check,No
+6774-XHUOV,Male,0,18,82.1,Two Year,Fiber Optic,Electronic Check,No
+1781-IHZZQ,Male,0,22,40.65,Two Year,No,Electronic Check,No
+3113-YXCHL,Female,0,58,57.99,Month-to-month,DSL,Credit Card,No
+8264-JTCFG,Female,0,53,46.61,Month-to-month,DSL,Bank Transfer,No
+7744-RKSES,Female,0,1,43.27,One Year,DSL,Bank Transfer,Yes
+3551-LJHXI,Male,1,61,57.04,One Year,DSL,Electronic Check,No
+9676-UHWIO,Female,0,31,43.14,Two Year,Fiber Optic,Bank Transfer,No
+9078-PNHRJ,Female,0,31,24.9,Two Year,No,Electronic Check,No
+7971-TFLBG,Male,1,66,33.35,Month-to-month,No,Bank Transfer,No
+5943-CMCRK,Female,0,19,43.55,Month-to-month,DSL,Electronic Check,No
+5135-FAAWH,Male,0,53,70.41,Month-to-month,Fiber Optic,Mailed Check,No
+1612-PKEDF,Female,0,22,78.54,Month-to-month,Fiber Optic,Bank Transfer,Yes
+7509-VSILK,Female,0,23,91.19,Month-to-month,Fiber Optic,Credit Card,Yes
+8183-AMWUU,Female,0,15,80.41,One Year,Fiber Optic,Bank Transfer,Yes
+1669-MBDFZ,Male,0,26,36.88,Two Year,DSL,Bank Transfer,No
+9438-EYCAD,Female,0,3,89.6,Month-to-month,Fiber Optic,Electronic Check,Yes
+4864-TBZEC,Female,1,20,91.94,Two Year,Fiber Optic,Bank Transfer,No
+1264-TFRFS,Female,1,40,65.31,One Year,Fiber Optic,Bank Transfer,No
+8544-KBOLL,Female,1,39,108.58,Two Year,Fiber Optic,Bank Transfer,No
+3504-UXBVC,Male,0,72,44.99,Month-to-month,DSL,Credit Card,No
+1587-ZPUXZ,Male,0,18,56.38,Two Year,DSL,Mailed Check,No
+9381-AUCTB,Female,0,41,30.73,One Year,No,Credit Card,No
+7450-ORZKY,Female,0,70,66.62,Month-to-month,Fiber Optic,Electronic Check,No
+3326-PVQEL,Female,1,27,18.25,Month-to-month,No,Credit Card,No
+2674-OCATP,Male,0,15,45.81,Two Year,DSL,Electronic Check,No
+7049-BCHXO,Female,1,37,52.56,Month-to-month,Fiber Optic,Credit Card,No
+2958-FITAH,Female,0,58,84.85,Month-to-month,Fiber Optic,Bank Transfer,Yes
+4830-WCDZY,Male,1,5,18.25,Month-to-month,No,Electronic Check,Yes
+6925-OUCYU,Male,1,7,45.18,One Year,DSL,Mailed Check,No
+1948-NTNDL,Male,0,41,36.94,Two Year,DSL,Credit Card,No
+8568-GICMO,Female,0,10,81.95,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2138-AFWBX,Male,0,62,18.25,Month-to-month,No,Electronic Check,No
+7701-FNDUH,Male,0,26,18.25,Two Year,No,Bank Transfer,No
+6661-NTQYH,Female,0,68,18.25,One Year,No,Mailed Check,No
+7999-NZFWV,Male,0,24,28.23,Two Year,No,Credit Card,No
+2967-YSNSC,Female,1,41,47.66,Month-to-month,DSL,Mailed Check,No
+6394-ITMGN,Female,0,65,57.6,Month-to-month,DSL,Electronic Check,No
+8230-IWYSO,Male,0,17,46.29,Month-to-month,DSL,Bank Transfer,Yes
+8155-NXFUD,Female,0,24,44.79,One Year,DSL,Mailed Check,No
+1285-IAXTY,Male,0,27,18.25,Month-to-month,No,Bank Transfer,No
+2762-INIDD,Male,0,7,19.32,Month-to-month,No,Electronic Check,Yes
+1987-HBINV,Male,0,12,44.77,Month-to-month,DSL,Credit Card,Yes
+4198-WPQPL,Female,0,3,50.34,Month-to-month,Fiber Optic,Credit Card,Yes
+6154-KNRUU,Male,0,10,18.25,Two Year,No,Credit Card,No
+2348-PTECL,Female,0,33,80.56,Month-to-month,Fiber Optic,Credit Card,Yes
+8156-IIDCQ,Female,0,46,47.15,One Year,DSL,Credit Card,No
+5577-XAHMW,Female,0,59,71.96,Two Year,Fiber Optic,Credit Card,No
+2447-LVLNO,Male,0,52,67.71,Month-to-month,Fiber Optic,Electronic Check,No
+1526-ISZTV,Female,0,6,54.09,One Year,Fiber Optic,Bank Transfer,Yes
+8986-FTYSD,Female,1,2,48.9,Two Year,Fiber Optic,Credit Card,No
+2846-GDVLM,Male,0,29,41.32,Two Year,DSL,Mailed Check,No
+9770-VLBXB,Male,0,40,39.87,Month-to-month,No,Electronic Check,No
+3394-WIAHW,Female,0,61,75.44,Month-to-month,Fiber Optic,Bank Transfer,No
+5005-FVYRQ,Female,0,68,87.26,Month-to-month,Fiber Optic,Electronic Check,Yes
+7716-LFZHS,Male,1,68,18.25,One Year,No,Electronic Check,No
+4451-JAYMQ,Female,0,29,48.4,One Year,DSL,Bank Transfer,No
+9333-CPMTX,Female,0,62,36.56,One Year,DSL,Credit Card,No
+6808-MFQNQ,Female,0,60,18.25,Month-to-month,No,Electronic Check,No
+2159-KTAZG,Female,0,41,53.94,Month-to-month,DSL,Credit Card,No
+1340-UQJKV,Male,0,65,73.55,One Year,Fiber Optic,Mailed Check,No
+7376-IXEQI,Female,0,64,28.37,Month-to-month,DSL,Mailed Check,No
+1855-USGWI,Male,0,63,46.18,One Year,DSL,Electronic Check,No
+6670-MKNSK,Female,0,48,66.41,Month-to-month,Fiber Optic,Credit Card,No
+2356-NMAHL,Male,0,20,27.67,Month-to-month,DSL,Bank Transfer,No
+9210-LHHUM,Female,0,37,63.06,Month-to-month,Fiber Optic,Electronic Check,Yes
+7588-PAMZG,Male,0,64,99.55,Month-to-month,Fiber Optic,Bank Transfer,No
+1987-ZEHYN,Female,0,5,36.55,Month-to-month,No,Credit Card,Yes
+4741-MOWQO,Male,0,34,50.83,Month-to-month,Fiber Optic,Electronic Check,No
+2875-RRBDA,Female,0,39,42.74,Month-to-month,DSL,Mailed Check,Yes
+9611-RESOH,Female,0,67,20.61,Month-to-month,No,Mailed Check,No
+4808-LZSOI,Male,0,62,71.81,Month-to-month,Fiber Optic,Credit Card,No
+6889-IJBSK,Male,0,24,67.03,One Year,Fiber Optic,Credit Card,No
+5658-VIYGC,Male,0,3,30.96,Month-to-month,No,Bank Transfer,Yes
+4155-FUBFC,Male,1,71,86.31,One Year,Fiber Optic,Credit Card,No
+7031-HBQIL,Male,0,67,87.59,One Year,Fiber Optic,Bank Transfer,No
+3466-KAWMO,Female,0,50,78.96,One Year,Fiber Optic,Mailed Check,No
+6476-UQYWX,Male,0,29,52.3,Two Year,DSL,Electronic Check,No
+6624-FUVKR,Male,1,32,40.87,Month-to-month,DSL,Electronic Check,No
+7563-CMWIU,Female,0,39,56.08,One Year,Fiber Optic,Bank Transfer,No
+4259-LBCCL,Male,1,9,25.77,Two Year,DSL,Electronic Check,No
+7990-IWHKP,Male,1,14,34.78,Two Year,DSL,Bank Transfer,No
+2141-DAXGB,Male,0,68,42.59,Month-to-month,DSL,Bank Transfer,No
+7583-EGDEX,Female,1,64,59.6,Month-to-month,Fiber Optic,Mailed Check,No
+5928-AOTSJ,Male,0,20,61.44,Month-to-month,Fiber Optic,Bank Transfer,No
+8611-RCKOK,Female,1,28,70.46,One Year,Fiber Optic,Bank Transfer,Yes
+2829-EHBPT,Female,0,14,85.37,One Year,Fiber Optic,Electronic Check,Yes
+2054-DQMRE,Male,0,44,79.01,Month-to-month,Fiber Optic,Bank Transfer,No
+8069-XXCKM,Female,0,39,64.64,Month-to-month,Fiber Optic,Bank Transfer,No
+8939-ZNVKJ,Male,0,28,75.56,One Year,Fiber Optic,Credit Card,Yes
+3309-OUJEZ,Male,0,64,59.06,Month-to-month,Fiber Optic,Electronic Check,No
+3172-EJECW,Male,0,32,18.25,Two Year,No,Electronic Check,No
+7789-DRIQM,Male,0,9,18.25,One Year,No,Bank Transfer,No
+5154-OTQMP,Male,0,28,27.15,Month-to-month,No,Bank Transfer,No
+4236-IQMBM,Female,0,17,18.61,One Year,No,Bank Transfer,No
+5916-WSCJB,Female,0,55,73.11,Month-to-month,Fiber Optic,Mailed Check,Yes
+2439-MSZQU,Female,0,10,84.67,One Year,Fiber Optic,Electronic Check,Yes
+1382-LULKG,Female,0,6,63.03,Two Year,Fiber Optic,Bank Transfer,No
+5931-SAXCM,Male,0,48,80.6,Two Year,Fiber Optic,Credit Card,No
+7652-QCRHV,Male,0,67,45.82,Month-to-month,No,Electronic Check,No
+7905-SEGUH,Female,0,41,63.21,Month-to-month,Fiber Optic,Credit Card,No
+2307-EQEDV,Male,1,60,18.25,Month-to-month,No,Bank Transfer,No
+4730-UBKVM,Female,0,42,29.91,Month-to-month,DSL,Bank Transfer,No
+4630-LVUVK,Female,1,71,26.66,Month-to-month,No,Mailed Check,No
+1475-EQXTI,Female,0,28,95.96,Month-to-month,Fiber Optic,Electronic Check,Yes
+1557-ZLFQS,Female,0,13,95.46,Month-to-month,Fiber Optic,Mailed Check,Yes
+5761-PLLTF,Male,0,15,55.14,Month-to-month,DSL,Bank Transfer,Yes
+8166-WZDFK,Male,0,36,85.55,Month-to-month,Fiber Optic,Credit Card,No
+9125-XWOKY,Female,0,15,27.57,Two Year,No,Mailed Check,No
+7642-RQSUN,Female,0,56,53.7,One Year,DSL,Mailed Check,No
+4802-RSOOD,Female,0,4,78.65,Month-to-month,Fiber Optic,Credit Card,Yes
+1364-CPIHT,Female,0,52,65.4,Month-to-month,Fiber Optic,Credit Card,No
+8084-QQQAH,Female,0,10,42.56,Month-to-month,No,Bank Transfer,Yes
+8742-FCEMO,Male,0,45,91.03,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8661-WPRVV,Female,0,29,35.68,Month-to-month,DSL,Electronic Check,Yes
+5778-CVJJU,Female,0,53,82.78,Two Year,Fiber Optic,Electronic Check,No
+2999-LBIXC,Male,0,29,92.53,One Year,Fiber Optic,Mailed Check,Yes
+1695-YOCSR,Male,0,23,50.02,One Year,DSL,Electronic Check,No
+3841-QHGGC,Male,0,57,72.54,Month-to-month,Fiber Optic,Electronic Check,No
+2088-DYEAO,Male,1,50,39.16,Two Year,No,Mailed Check,No
+6668-MHHEI,Male,0,21,25.06,Two Year,No,Electronic Check,No
+9448-DCBHW,Male,0,43,37.47,Month-to-month,DSL,Electronic Check,No
+5897-NNDFK,Male,0,10,18.25,Month-to-month,No,Credit Card,Yes
+4426-HCNMM,Male,0,30,39.83,Month-to-month,Fiber Optic,Credit Card,Yes
+6409-MSFPB,Male,0,51,68.68,Month-to-month,DSL,Credit Card,No
+6776-WBJPF,Female,0,33,34.96,One Year,DSL,Bank Transfer,No
+8355-BBZMX,Male,0,18,56.57,Month-to-month,DSL,Bank Transfer,No
+3555-BGCHW,Female,0,22,18.25,Month-to-month,No,Credit Card,No
+5727-WVGUG,Female,0,64,47.0,Month-to-month,DSL,Bank Transfer,No
+3368-QIUMU,Female,0,21,50.4,Month-to-month,DSL,Credit Card,No
+8570-USYYV,Female,0,1,60.13,Two Year,Fiber Optic,Mailed Check,No
+1182-WJJDH,Female,0,15,86.48,One Year,Fiber Optic,Bank Transfer,Yes
+2589-TTRNR,Female,0,36,72.62,One Year,Fiber Optic,Bank Transfer,Yes
+7555-NTUXO,Female,0,47,81.63,Month-to-month,Fiber Optic,Electronic Check,No
+7846-DMWHR,Female,0,54,62.45,One Year,DSL,Credit Card,No
+7046-NBRXB,Male,0,32,30.88,Month-to-month,No,Electronic Check,No
+8016-LQOYQ,Female,1,58,43.86,One Year,DSL,Bank Transfer,No
+8161-ZRVFQ,Female,0,46,98.33,Month-to-month,Fiber Optic,Mailed Check,No
+7056-FELYK,Female,0,54,74.46,Month-to-month,Fiber Optic,Bank Transfer,No
+5728-AKSIB,Female,0,33,46.12,Month-to-month,DSL,Electronic Check,Yes
+5523-DDROS,Male,0,39,20.04,Month-to-month,No,Credit Card,No
+3224-FPXLS,Female,0,23,60.29,Two Year,Fiber Optic,Electronic Check,No
+9662-ZAYXW,Male,0,43,28.97,Month-to-month,DSL,Credit Card,No
+7318-WUUKM,Male,0,55,18.25,Month-to-month,No,Credit Card,No
+4607-LKQDO,Female,0,2,62.84,Month-to-month,Fiber Optic,Electronic Check,Yes
+5888-IUTSS,Female,0,66,71.67,Two Year,Fiber Optic,Mailed Check,No
+2316-JQEVP,Male,0,38,84.91,Month-to-month,Fiber Optic,Electronic Check,Yes
+3587-ICOPR,Female,0,29,18.25,One Year,No,Mailed Check,No
+8935-NCLIG,Female,0,67,47.64,Two Year,DSL,Electronic Check,No
+5072-MREMD,Male,0,71,38.93,Month-to-month,DSL,Electronic Check,No
+5424-FKVXV,Male,0,36,105.54,Month-to-month,Fiber Optic,Electronic Check,Yes
+3016-DMWMM,Female,0,29,63.1,Month-to-month,DSL,Electronic Check,No
+9353-IXHGD,Female,0,37,72.03,Two Year,Fiber Optic,Credit Card,No
+8170-FLLUH,Female,0,45,78.27,Month-to-month,Fiber Optic,Credit Card,No
+2461-ADUKC,Male,0,16,28.92,Month-to-month,DSL,Mailed Check,Yes
+2548-YQVVJ,Female,0,31,42.43,One Year,DSL,Electronic Check,Yes
+7708-LOUJN,Male,0,34,67.8,One Year,Fiber Optic,Bank Transfer,No
+4748-FXBVQ,Male,0,50,30.91,Month-to-month,No,Credit Card,No
+8011-NJCYC,Female,0,65,63.84,Month-to-month,Fiber Optic,Bank Transfer,No
+3158-FQLVT,Male,0,62,94.89,Month-to-month,Fiber Optic,Credit Card,Yes
+8703-KYDZZ,Female,0,43,44.21,Month-to-month,DSL,Credit Card,No
+4923-WPOQH,Female,0,56,64.57,Month-to-month,Fiber Optic,Electronic Check,No
+3745-LVUJO,Male,0,15,45.39,Two Year,DSL,Credit Card,No
+3792-BEFGU,Female,0,48,83.84,Month-to-month,Fiber Optic,Credit Card,No
+9224-WZGTY,Male,1,49,81.24,Two Year,Fiber Optic,Credit Card,No
+4709-LPPKU,Male,0,44,23.88,One Year,No,Electronic Check,No
+5579-MGDOS,Female,1,10,85.53,Month-to-month,Fiber Optic,Electronic Check,Yes
+5552-KHAWY,Female,1,20,84.8,One Year,Fiber Optic,Bank Transfer,No
+9835-HCIBB,Female,0,70,84.86,Month-to-month,Fiber Optic,Electronic Check,No
+4276-OWLZD,Female,1,8,18.69,Two Year,No,Electronic Check,No
+6223-IWEXT,Male,0,45,71.61,Two Year,Fiber Optic,Mailed Check,No
+7683-VIQZL,Male,0,34,42.51,Month-to-month,DSL,Credit Card,No
+1025-YJMSK,Male,0,51,18.25,Month-to-month,No,Bank Transfer,No
+9652-UHHDO,Female,0,4,46.27,Month-to-month,DSL,Electronic Check,Yes
+8006-KKAQO,Male,0,39,44.93,Month-to-month,DSL,Mailed Check,No
+7707-FXVYO,Male,0,24,64.86,Month-to-month,DSL,Electronic Check,No
+9350-INRZQ,Female,0,55,18.25,Month-to-month,No,Mailed Check,No
+8763-TIKXV,Female,0,26,33.16,One Year,DSL,Mailed Check,No
+2696-RFBOZ,Female,0,25,29.75,Month-to-month,No,Credit Card,No
+7420-NEFFV,Male,1,36,75.86,Two Year,Fiber Optic,Mailed Check,No
+7589-RNJNM,Female,0,71,36.76,Two Year,DSL,Credit Card,No
+2757-CFHLM,Male,0,58,84.39,Month-to-month,Fiber Optic,Electronic Check,No
+9811-AQPKM,Male,0,12,41.65,Two Year,DSL,Electronic Check,No
+5958-LFIPD,Male,0,1,93.29,Month-to-month,Fiber Optic,Electronic Check,Yes
+3743-ZYLKE,Male,0,50,63.6,Month-to-month,Fiber Optic,Electronic Check,No
+8186-WWFVR,Male,0,25,68.03,One Year,Fiber Optic,Credit Card,No
+1619-SBQKK,Female,0,5,46.53,Month-to-month,DSL,Electronic Check,Yes
+9436-PBBWH,Male,0,68,91.29,One Year,Fiber Optic,Mailed Check,No
+4212-JHDOA,Female,1,6,18.25,Two Year,No,Bank Transfer,No
+8594-GQTXR,Male,0,26,79.52,Two Year,Fiber Optic,Bank Transfer,No
+6973-VLIEJ,Male,0,55,18.25,One Year,No,Mailed Check,No
+4619-EJKUX,Female,0,39,56.0,One Year,DSL,Electronic Check,No
+3217-HBWHP,Male,0,9,18.25,Month-to-month,No,Credit Card,Yes
+6722-VEYCL,Male,0,45,52.43,Month-to-month,DSL,Credit Card,No
+2676-MJDIV,Female,0,14,53.04,One Year,DSL,Electronic Check,No
+8927-WBSAY,Female,0,55,18.25,Month-to-month,No,Bank Transfer,No
+5422-QCTTU,Male,0,9,24.51,Month-to-month,No,Bank Transfer,Yes
+8778-QGZNQ,Male,0,15,68.93,Month-to-month,Fiber Optic,Credit Card,Yes
+5369-MTTUR,Male,0,37,50.98,One Year,DSL,Credit Card,Yes
+4008-RAZZM,Female,0,50,34.51,Month-to-month,DSL,Bank Transfer,No
+4699-WJKII,Male,0,72,68.02,One Year,Fiber Optic,Credit Card,No
+2913-AQVBX,Female,0,21,36.38,Month-to-month,No,Electronic Check,No
+2772-IDEKX,Female,0,57,58.45,Month-to-month,DSL,Credit Card,No
+1660-CLZSS,Male,0,19,18.25,Month-to-month,No,Mailed Check,No
+2132-GOWGZ,Female,0,58,66.56,Month-to-month,DSL,Mailed Check,No
+8812-UNDWJ,Male,0,6,18.25,Two Year,No,Credit Card,No
+9275-ORTMH,Male,0,4,24.57,Month-to-month,No,Bank Transfer,Yes
+7696-PSPGN,Female,0,43,59.59,Month-to-month,Fiber Optic,Mailed Check,No
+5570-DZOCE,Female,1,42,79.46,Month-to-month,Fiber Optic,Bank Transfer,No
+4607-XJDCB,Female,0,3,18.86,Month-to-month,No,Credit Card,Yes
+9120-QWUXT,Female,0,1,62.79,Month-to-month,Fiber Optic,Electronic Check,Yes
+1278-MEUIY,Female,0,55,66.15,Month-to-month,Fiber Optic,Mailed Check,No
+4832-VFEYJ,Female,0,15,65.56,Two Year,Fiber Optic,Credit Card,No
+7534-GFUTC,Male,0,47,45.92,One Year,DSL,Credit Card,No
+9575-SVODL,Male,0,46,33.7,Month-to-month,No,Electronic Check,No
+4109-SDOIE,Male,0,58,68.51,Month-to-month,DSL,Credit Card,No
+7028-WZREY,Female,0,71,19.95,Month-to-month,No,Credit Card,No
+1205-YPOVD,Female,0,39,48.59,Month-to-month,DSL,Credit Card,No
+6141-UVUHQ,Female,0,3,89.23,One Year,Fiber Optic,Electronic Check,Yes
+9463-WJJBI,Male,0,30,39.61,Two Year,DSL,Bank Transfer,No
+4722-JVYQD,Male,0,35,35.6,Month-to-month,DSL,Electronic Check,No
+6679-TOYUE,Female,0,57,68.38,Two Year,DSL,Bank Transfer,No
+3800-AYSDQ,Female,0,29,72.84,Month-to-month,Fiber Optic,Electronic Check,Yes
+8361-HOGFA,Female,0,50,77.61,Month-to-month,Fiber Optic,Electronic Check,No
+1406-ZGYQB,Female,0,62,18.25,Month-to-month,No,Electronic Check,No
+1680-IMFFT,Male,0,52,38.71,Month-to-month,DSL,Electronic Check,No
+3292-CQQLP,Male,0,14,97.65,Two Year,Fiber Optic,Electronic Check,No
+1174-MWAQC,Male,0,35,80.55,Month-to-month,Fiber Optic,Mailed Check,Yes
+4171-DRQSK,Female,1,28,44.66,Month-to-month,DSL,Bank Transfer,No
+2907-CHNZA,Male,0,58,91.72,Two Year,Fiber Optic,Bank Transfer,No
+2293-BWDXS,Female,0,30,55.26,Two Year,Fiber Optic,Bank Transfer,No
+5997-YAQHS,Female,0,7,70.02,One Year,Fiber Optic,Credit Card,Yes
+3240-EPFHM,Female,0,39,72.3,Two Year,DSL,Mailed Check,No
+2855-CSLPK,Male,0,69,74.4,Month-to-month,Fiber Optic,Electronic Check,No
+2481-YTDLW,Male,0,35,44.32,Two Year,DSL,Electronic Check,No
+4093-SYEHG,Female,0,52,89.15,One Year,Fiber Optic,Mailed Check,No
+4277-XWCRP,Male,0,14,36.98,Two Year,No,Bank Transfer,No
+5690-SRTPH,Female,0,63,59.38,One Year,Fiber Optic,Electronic Check,No
+8291-AQLUK,Female,0,36,80.14,Month-to-month,Fiber Optic,Electronic Check,Yes
+1139-QFAEY,Female,0,24,66.07,One Year,DSL,Electronic Check,No
+7043-NEVXA,Male,0,40,18.25,Month-to-month,No,Mailed Check,No
+1049-PISVE,Male,0,29,40.53,Month-to-month,DSL,Electronic Check,No
+9058-BOGDA,Female,1,53,75.35,Month-to-month,Fiber Optic,Mailed Check,No
+4765-GOWNW,Male,0,22,30.33,Two Year,No,Mailed Check,No
+9319-VXTXR,Male,0,72,57.87,Month-to-month,Fiber Optic,Credit Card,No
+3761-IYHZJ,Male,1,15,37.65,Month-to-month,Fiber Optic,Electronic Check,Yes
+7160-BFZEI,Male,0,69,77.59,Month-to-month,Fiber Optic,Electronic Check,Yes
+2988-RZTIQ,Female,0,64,58.99,Two Year,DSL,Bank Transfer,No
+4802-QLGCJ,Male,0,4,71.26,Month-to-month,Fiber Optic,Bank Transfer,Yes
+7241-YCPBX,Female,0,18,37.68,One Year,DSL,Credit Card,No
+7309-VZKWG,Female,0,42,73.0,Two Year,Fiber Optic,Bank Transfer,No
+2518-FTIVT,Male,0,30,64.17,Month-to-month,DSL,Mailed Check,Yes
+4554-OBUBV,Female,0,15,18.25,Month-to-month,No,Bank Transfer,No
+2742-JIAPF,Female,0,70,51.84,One Year,DSL,Credit Card,No
+5195-BDASZ,Male,0,55,61.16,Two Year,Fiber Optic,Mailed Check,No
+7409-UOVSP,Female,0,53,61.73,One Year,Fiber Optic,Electronic Check,No
+2271-VDBYM,Female,0,16,85.14,Month-to-month,Fiber Optic,Electronic Check,Yes
+9475-AQMDG,Male,0,34,64.61,Two Year,DSL,Electronic Check,No
+1816-IDSAJ,Male,0,27,85.67,Month-to-month,Fiber Optic,Electronic Check,Yes
+3093-JFPFQ,Male,0,13,20.35,One Year,DSL,Bank Transfer,No
+5937-RVRCT,Male,0,27,69.96,Two Year,Fiber Optic,Electronic Check,No
+8674-UYOOD,Male,0,69,77.87,Month-to-month,Fiber Optic,Bank Transfer,No
+4676-IZSXQ,Female,0,31,75.71,One Year,Fiber Optic,Mailed Check,Yes
+5138-YIJRT,Female,1,3,21.96,One Year,DSL,Electronic Check,Yes
+9560-UWOTO,Male,0,30,18.25,Two Year,No,Bank Transfer,No
+6119-AYNEK,Male,0,21,65.38,Month-to-month,Fiber Optic,Electronic Check,No
+6039-BHKRC,Female,0,6,44.19,Month-to-month,DSL,Electronic Check,Yes
+4901-ZAKPR,Male,0,32,51.79,Two Year,Fiber Optic,Bank Transfer,No
+2629-PWJRF,Male,0,42,29.2,Month-to-month,No,Mailed Check,No
+5370-DMXNC,Female,0,62,43.88,Month-to-month,DSL,Bank Transfer,No
+2993-FAWXN,Female,0,32,62.48,Two Year,Fiber Optic,Electronic Check,No
+1690-NJQIF,Female,0,39,77.32,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8786-YGQAV,Male,0,64,27.72,Two Year,DSL,Electronic Check,No
+5744-RXUBZ,Female,0,30,21.37,Month-to-month,No,Electronic Check,No
+5458-FZHDR,Male,0,63,53.39,Month-to-month,Fiber Optic,Credit Card,No
+6738-EORBV,Female,0,31,25.14,One Year,DSL,Electronic Check,Yes
+8352-MDVGK,Male,0,40,18.25,One Year,No,Bank Transfer,No
+9003-OAWCN,Male,1,33,66.4,One Year,Fiber Optic,Credit Card,No
+9312-AFFUP,Male,0,63,26.61,Month-to-month,No,Bank Transfer,No
+1644-QJURG,Female,0,25,74.78,Two Year,Fiber Optic,Electronic Check,No
+3668-OTSCD,Female,0,36,100.2,Month-to-month,Fiber Optic,Mailed Check,Yes
+1195-LXJWY,Female,0,24,18.82,Month-to-month,No,Bank Transfer,No
+9468-ZTXYM,Male,0,58,18.25,Month-to-month,DSL,Credit Card,No
+3591-WEDNJ,Female,0,39,50.59,One Year,Fiber Optic,Electronic Check,No
+2200-JZGPA,Female,0,46,60.65,Month-to-month,Fiber Optic,Bank Transfer,No
+8024-UIFSM,Male,0,10,85.61,Month-to-month,DSL,Bank Transfer,Yes
+3594-GVIVE,Male,0,32,74.56,Month-to-month,Fiber Optic,Electronic Check,Yes
+1086-QLWPC,Female,0,36,58.3,Month-to-month,DSL,Electronic Check,No
+7968-VIOEW,Female,0,28,87.09,Month-to-month,Fiber Optic,Bank Transfer,No
+3700-NTOPW,Female,0,16,59.8,One Year,Fiber Optic,Mailed Check,Yes
+6164-QWHUB,Male,0,16,18.25,Month-to-month,No,Credit Card,Yes
+9676-FLRVV,Female,0,18,52.71,Two Year,DSL,Electronic Check,No
+5384-QKJSN,Male,0,8,48.35,One Year,Fiber Optic,Credit Card,Yes
+5729-JOSDB,Male,0,70,56.73,Month-to-month,DSL,Mailed Check,No
+8178-NGWOV,Female,1,1,73.6,One Year,Fiber Optic,Credit Card,Yes
+1146-VOXHK,Female,0,62,82.39,Month-to-month,Fiber Optic,Electronic Check,No
+6628-IOAAS,Male,0,38,78.64,One Year,Fiber Optic,Mailed Check,No
+3242-JHOJA,Male,0,45,26.28,Two Year,No,Electronic Check,No
+2948-RBSMV,Female,0,58,23.25,Month-to-month,No,Bank Transfer,No
+2920-BPOMP,Female,0,1,48.38,One Year,DSL,Bank Transfer,Yes
+6552-UGXZQ,Female,0,32,45.55,Month-to-month,DSL,Mailed Check,No
+6388-EZQCG,Male,1,8,58.48,Month-to-month,Fiber Optic,Mailed Check,Yes
+1816-GUAQQ,Male,0,40,70.27,Two Year,Fiber Optic,Mailed Check,No
+7314-YCOUK,Female,0,56,71.04,Month-to-month,DSL,Electronic Check,No
+4893-IXXAY,Male,0,63,78.77,Month-to-month,Fiber Optic,Mailed Check,No
+7773-IGNSS,Male,0,36,88.71,Month-to-month,Fiber Optic,Electronic Check,Yes
+6057-IMOCK,Female,0,57,63.2,One Year,Fiber Optic,Electronic Check,No
+4764-NYHRS,Male,0,45,18.25,Month-to-month,No,Bank Transfer,No
+9575-PBHVF,Female,0,2,60.56,Two Year,Fiber Optic,Bank Transfer,No
+3763-OYHDO,Female,1,68,29.02,Month-to-month,DSL,Credit Card,No
+9923-TYQMR,Male,0,50,25.53,Month-to-month,DSL,Bank Transfer,No
+7476-MVOTJ,Male,0,29,24.8,One Year,No,Mailed Check,Yes
+1002-VNHWD,Female,1,10,18.25,Month-to-month,No,Electronic Check,Yes
+6626-TKZKK,Male,0,27,85.51,One Year,Fiber Optic,Electronic Check,Yes
+1897-QIBXO,Female,1,15,71.28,Month-to-month,Fiber Optic,Mailed Check,Yes
+6167-YDHIZ,Male,1,60,18.25,Month-to-month,No,Electronic Check,Yes
+7457-EPMGZ,Male,1,31,80.32,Month-to-month,Fiber Optic,Credit Card,Yes
+4792-CESLG,Male,0,21,18.25,Two Year,No,Credit Card,No
+4163-IFZQP,Female,0,60,77.57,One Year,Fiber Optic,Bank Transfer,No
+1990-CUZDJ,Male,0,58,65.74,One Year,Fiber Optic,Credit Card,No
+6876-VJLJM,Female,1,41,77.79,Month-to-month,Fiber Optic,Electronic Check,Yes
+7410-VPHHY,Female,0,46,27.68,One Year,DSL,Mailed Check,No
+8404-BLJLK,Female,0,45,54.34,Month-to-month,DSL,Electronic Check,No
+4278-PQZBR,Male,0,26,75.45,Two Year,Fiber Optic,Bank Transfer,No
+7539-SZWRQ,Female,0,51,18.25,One Year,No,Electronic Check,No
+1383-FYOCF,Female,0,36,54.66,One Year,Fiber Optic,Bank Transfer,No
+7204-AMUZN,Male,0,52,96.73,Month-to-month,Fiber Optic,Credit Card,No
+1922-DGVJG,Female,0,51,34.12,Month-to-month,DSL,Mailed Check,No
+2230-DWWFX,Female,0,3,48.16,Month-to-month,DSL,Credit Card,Yes
+4940-TLAHA,Male,1,14,63.61,Two Year,Fiber Optic,Bank Transfer,No
+4748-VFUCO,Female,0,49,118.75,Month-to-month,Fiber Optic,Mailed Check,Yes
+3875-XNRPF,Male,0,1,76.79,Month-to-month,Fiber Optic,Bank Transfer,Yes
+3103-NXHGH,Female,0,57,37.62,Month-to-month,DSL,Bank Transfer,No
+5172-FRBHK,Female,0,17,29.27,Month-to-month,No,Credit Card,Yes
+2205-FPTLK,Male,0,50,84.0,Month-to-month,Fiber Optic,Bank Transfer,No
+1956-JCMCO,Female,1,14,26.74,Two Year,No,Mailed Check,No
+7396-MQCTK,Female,0,59,71.12,One Year,Fiber Optic,Electronic Check,No
+3964-SVKPU,Female,0,3,50.29,Two Year,DSL,Bank Transfer,No
+3850-VFNXR,Male,0,40,73.14,Two Year,Fiber Optic,Credit Card,No
+4504-DWOKZ,Male,0,66,74.7,Month-to-month,Fiber Optic,Mailed Check,No
+9706-PEUJS,Male,0,34,65.58,Month-to-month,Fiber Optic,Mailed Check,No
+1067-SKBJK,Male,0,9,57.44,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8832-TPSWX,Male,0,21,51.76,Two Year,DSL,Credit Card,No
+1650-NBWEE,Female,0,25,82.28,Month-to-month,Fiber Optic,Bank Transfer,Yes
+6780-LRDVQ,Male,0,44,37.56,Month-to-month,No,Bank Transfer,No
+3217-TFYNK,Male,0,25,45.58,Month-to-month,DSL,Mailed Check,Yes
+5383-KRWVR,Male,0,9,42.41,Month-to-month,DSL,Mailed Check,Yes
+8031-WKULE,Female,0,62,18.25,Month-to-month,No,Mailed Check,No
+4414-IYIVJ,Female,1,26,44.53,Month-to-month,DSL,Electronic Check,Yes
+1917-SAGDA,Male,0,57,79.32,One Year,Fiber Optic,Mailed Check,Yes
+2678-HLVVR,Female,0,37,53.16,Two Year,Fiber Optic,Mailed Check,No
+8086-QNNRT,Female,1,16,87.83,Month-to-month,Fiber Optic,Bank Transfer,Yes
+5529-PAWKO,Female,0,37,66.46,Month-to-month,Fiber Optic,Bank Transfer,No
+5875-HVTFC,Female,0,24,42.65,Two Year,DSL,Credit Card,No
+8323-XZMMB,Male,0,26,52.17,Month-to-month,DSL,Bank Transfer,No
+9996-QFBDV,Male,0,20,74.91,Two Year,Fiber Optic,Mailed Check,No
+9135-LHKVT,Female,0,9,91.84,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8175-HZQTT,Female,0,29,82.55,One Year,Fiber Optic,Credit Card,Yes
+7582-PNKGP,Female,0,31,73.22,One Year,Fiber Optic,Mailed Check,Yes
+8212-OXPUW,Female,0,19,18.25,One Year,DSL,Bank Transfer,No
+7231-ICSTE,Male,1,20,56.95,Two Year,DSL,Mailed Check,No
+2257-QOWYH,Female,0,27,18.25,Month-to-month,No,Bank Transfer,No
+2230-UNTGU,Male,0,44,85.22,Month-to-month,Fiber Optic,Bank Transfer,No
+6750-LQQJS,Female,0,35,50.88,Month-to-month,DSL,Electronic Check,No
+5589-KBRGL,Male,0,71,42.61,Two Year,DSL,Bank Transfer,No
+3617-BTRFX,Female,0,22,56.44,Month-to-month,DSL,Credit Card,No
+7628-TCEYH,Male,1,15,51.25,Two Year,DSL,Mailed Check,No
+9775-HLXWH,Male,0,13,25.94,Month-to-month,No,Electronic Check,Yes
+7026-NHXJG,Male,0,4,18.25,Month-to-month,No,Bank Transfer,Yes
+8587-MDEZV,Female,0,56,22.48,One Year,No,Electronic Check,No
+6457-FXXWV,Male,0,23,18.25,Month-to-month,No,Credit Card,No
+8542-KNEFJ,Female,0,34,18.25,Month-to-month,No,Mailed Check,No
+2447-NXCLP,Male,0,17,70.67,Month-to-month,Fiber Optic,Credit Card,Yes
+6462-QAWJY,Male,0,28,62.56,Month-to-month,DSL,Credit Card,No
+7324-XBIVM,Female,0,14,79.38,One Year,Fiber Optic,Bank Transfer,Yes
+6208-PRSLH,Male,0,34,50.18,One Year,DSL,Electronic Check,No
+9080-OJOOW,Female,0,57,54.25,Month-to-month,DSL,Credit Card,No
+5774-MQIHT,Female,0,55,34.5,Month-to-month,DSL,Credit Card,No
+8124-RMPIL,Female,0,66,56.08,Month-to-month,Fiber Optic,Credit Card,No
+4109-SGYCP,Female,0,37,23.95,Month-to-month,DSL,Mailed Check,No
+8185-PWGDY,Male,0,68,47.77,Two Year,DSL,Credit Card,No
+3535-MMQQE,Male,0,26,86.84,Two Year,Fiber Optic,Credit Card,No
+6509-SMYZN,Female,0,61,32.95,Month-to-month,No,Mailed Check,No
+2630-VDGHY,Male,1,67,65.03,Month-to-month,Fiber Optic,Mailed Check,No
+2695-FFXUC,Male,0,52,38.27,Two Year,No,Credit Card,No
+8579-CMVBP,Female,1,18,69.52,Month-to-month,DSL,Electronic Check,Yes
+9597-FHWHY,Male,0,53,52.29,Month-to-month,DSL,Bank Transfer,No
+5482-LQETY,Female,0,63,92.85,One Year,Fiber Optic,Credit Card,No
+5820-ZTGVD,Male,1,53,85.48,Month-to-month,Fiber Optic,Electronic Check,Yes
+5620-MJRQT,Male,0,27,72.24,Month-to-month,Fiber Optic,Electronic Check,Yes
+3547-MQVDA,Female,0,31,67.03,Two Year,Fiber Optic,Electronic Check,No
+4968-OMQXZ,Male,0,1,55.64,One Year,Fiber Optic,Credit Card,Yes
+6447-RMWNH,Male,1,6,18.25,Month-to-month,No,Bank Transfer,Yes
+1314-ZOMGE,Female,1,11,72.16,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9347-YPWBV,Male,0,34,42.42,Month-to-month,DSL,Electronic Check,Yes
+1721-QGMRN,Female,0,63,73.65,One Year,Fiber Optic,Credit Card,No
+2117-RMKUU,Male,0,53,18.25,Month-to-month,DSL,Electronic Check,No
+2647-WQHST,Female,0,18,54.35,Month-to-month,DSL,Electronic Check,Yes
+1142-ITJLU,Female,1,21,55.74,Two Year,DSL,Credit Card,No
+8069-AYTIV,Female,0,19,79.45,Month-to-month,Fiber Optic,Bank Transfer,Yes
+4072-LCKBP,Female,0,4,30.97,Month-to-month,DSL,Bank Transfer,Yes
+4871-OLAMN,Female,0,29,49.4,Month-to-month,DSL,Credit Card,Yes
+6048-HHLAK,Male,0,25,75.27,Month-to-month,Fiber Optic,Electronic Check,Yes
+4303-JSKGK,Male,1,56,80.69,Month-to-month,Fiber Optic,Mailed Check,No
+7416-AZUUH,Female,0,63,93.61,Two Year,Fiber Optic,Electronic Check,No
+5485-VRFEM,Male,0,27,72.86,Two Year,Fiber Optic,Electronic Check,No
+1191-SVHIQ,Female,1,60,47.18,Month-to-month,DSL,Credit Card,No
+5322-SKXQU,Male,0,49,34.63,Month-to-month,DSL,Credit Card,No
+8282-BHSGQ,Male,0,65,56.06,One Year,DSL,Electronic Check,No
+2051-BFWES,Female,0,38,30.43,Month-to-month,No,Electronic Check,No
+8411-DVZQK,Female,0,52,77.6,Month-to-month,Fiber Optic,Mailed Check,No
+3105-MTZQI,Male,0,1,32.36,Two Year,DSL,Credit Card,No
+2251-WNSZC,Male,1,40,36.8,Month-to-month,DSL,Electronic Check,Yes
+6869-HXAJR,Female,0,21,18.25,Month-to-month,No,Credit Card,No
+3863-HALHX,Male,1,15,66.66,Month-to-month,Fiber Optic,Electronic Check,Yes
+7513-DFLIO,Male,0,50,30.51,Month-to-month,No,Bank Transfer,No
+1183-LXWNM,Female,0,48,49.75,Month-to-month,DSL,Electronic Check,No
+9728-BCZXV,Male,0,32,46.92,Month-to-month,DSL,Bank Transfer,No
+2096-ZTHJS,Female,0,49,92.81,Month-to-month,Fiber Optic,Electronic Check,Yes
+9002-XECZP,Female,0,68,78.65,One Year,Fiber Optic,Bank Transfer,No
+1270-CLIUL,Female,1,45,68.07,Month-to-month,Fiber Optic,Bank Transfer,No
+7305-WRTLW,Male,0,32,66.6,Month-to-month,Fiber Optic,Bank Transfer,No
+8299-WPWPA,Male,0,4,72.22,One Year,Fiber Optic,Electronic Check,Yes
+4672-BCZUY,Female,0,65,69.6,Two Year,Fiber Optic,Bank Transfer,No
+6552-TVUAT,Female,0,71,56.44,Month-to-month,DSL,Credit Card,No
+3341-OZZNT,Male,0,65,80.06,Month-to-month,Fiber Optic,Bank Transfer,No
+1974-NYUXY,Male,0,18,18.25,Month-to-month,No,Credit Card,No
+3672-KPLOW,Male,0,54,41.62,One Year,DSL,Bank Transfer,No
+2987-RUCVH,Female,0,47,83.44,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9383-CHRJY,Female,0,6,87.13,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8347-QHWKE,Male,0,66,18.25,Month-to-month,No,Mailed Check,No
+7009-MUWEX,Male,0,9,72.95,Month-to-month,Fiber Optic,Electronic Check,Yes
+5538-MFEIP,Male,0,68,76.1,Month-to-month,Fiber Optic,Electronic Check,No
+8616-HSKLL,Female,0,23,28.58,Month-to-month,No,Credit Card,No
+5006-ZMHVZ,Female,0,43,23.36,Two Year,No,Mailed Check,No
+3504-GZUXO,Male,1,51,79.89,One Year,Fiber Optic,Mailed Check,No
+7686-TYLAW,Male,0,72,72.16,Month-to-month,Fiber Optic,Bank Transfer,No
+9469-HEOAA,Female,0,25,35.33,Month-to-month,DSL,Bank Transfer,No
+7837-JUOQV,Female,1,35,84.41,Month-to-month,Fiber Optic,Credit Card,Yes
+9869-CMPHO,Male,0,17,31.79,Month-to-month,No,Bank Transfer,Yes
+6904-QVZMQ,Male,0,18,29.82,Two Year,No,Credit Card,No
+1165-QPNMF,Male,0,27,54.96,Two Year,DSL,Mailed Check,No
+7509-NOHOV,Female,0,15,63.34,Month-to-month,Fiber Optic,Credit Card,Yes
+4580-MQUXC,Male,0,69,68.91,Month-to-month,Fiber Optic,Bank Transfer,No
+8984-WYBZO,Female,0,15,35.44,Month-to-month,No,Bank Transfer,Yes
+1985-TFFRR,Female,0,42,79.27,One Year,Fiber Optic,Credit Card,No
+7928-YNNMG,Male,0,34,75.67,One Year,Fiber Optic,Bank Transfer,Yes
+8566-SKOLC,Male,0,48,41.98,Two Year,DSL,Bank Transfer,No
+8504-CSTDC,Female,0,8,90.21,One Year,Fiber Optic,Electronic Check,Yes
+9095-ZPLHX,Male,0,10,23.75,Month-to-month,DSL,Electronic Check,Yes
+7524-QGKRA,Female,0,5,25.53,One Year,No,Bank Transfer,Yes
+3402-DMFZN,Male,0,48,74.2,One Year,Fiber Optic,Mailed Check,No
+2956-POODH,Male,0,26,59.97,Month-to-month,Fiber Optic,Electronic Check,No
+9378-PPDMZ,Male,0,23,94.4,Month-to-month,Fiber Optic,Bank Transfer,Yes
+3284-BCVHX,Male,0,62,18.25,One Year,No,Electronic Check,No
+4854-KIGMB,Female,0,13,46.46,One Year,DSL,Electronic Check,No
+4847-GXLSG,Female,1,9,51.34,One Year,DSL,Mailed Check,Yes
+2001-YPCJF,Female,0,20,18.25,One Year,No,Mailed Check,No
+9849-REUGB,Male,1,57,25.33,One Year,No,Electronic Check,No
+5266-MWEFX,Female,0,24,19.31,One Year,No,Credit Card,No
+2657-NLDWF,Female,0,33,56.86,Month-to-month,DSL,Electronic Check,No
+9479-JROHZ,Female,0,20,87.16,One Year,DSL,Mailed Check,No
+1607-IEJTF,Male,0,60,49.06,Month-to-month,DSL,Electronic Check,No
+3671-XCJKK,Female,1,48,52.25,Month-to-month,DSL,Electronic Check,Yes
+8263-DDQIS,Male,0,64,63.3,Month-to-month,Fiber Optic,Bank Transfer,No
+1725-XFCVA,Male,0,30,47.58,One Year,DSL,Mailed Check,No
+5051-VPWKM,Female,0,17,70.52,One Year,Fiber Optic,Electronic Check,No
+6634-ILWNA,Male,1,14,54.35,Two Year,DSL,Credit Card,No
+2814-JSOEO,Female,0,19,57.89,Month-to-month,Fiber Optic,Electronic Check,No
+3931-WYBMX,Female,0,71,18.25,Month-to-month,No,Mailed Check,No
+3415-OYJNJ,Female,0,59,59.16,Month-to-month,DSL,Electronic Check,No
+7782-IYNCT,Female,0,67,77.52,Month-to-month,Fiber Optic,Mailed Check,No
+8905-JCKKU,Female,0,44,60.89,One Year,DSL,Bank Transfer,No
+7548-VMGWQ,Male,1,32,49.36,Month-to-month,DSL,Bank Transfer,Yes
+3941-BLYJR,Female,0,11,81.12,One Year,Fiber Optic,Mailed Check,Yes
+7197-KPQSR,Male,0,2,71.29,One Year,Fiber Optic,Mailed Check,Yes
+2012-ZPFYL,Female,0,68,72.68,Month-to-month,Fiber Optic,Credit Card,No
+5586-OOPJL,Female,0,17,33.57,Two Year,No,Electronic Check,No
+6877-BZOHG,Female,0,40,73.28,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2902-WNHLM,Male,1,46,59.2,Month-to-month,DSL,Bank Transfer,No
+2789-KQQXD,Male,0,4,73.68,Two Year,Fiber Optic,Bank Transfer,No
+9711-EZPDV,Male,1,38,30.84,Two Year,DSL,Bank Transfer,No
+7543-NJGMT,Male,0,63,59.75,Month-to-month,Fiber Optic,Electronic Check,No
+4195-ECODO,Female,0,29,72.94,Month-to-month,Fiber Optic,Credit Card,No
+6555-SMJUE,Female,0,19,55.99,Month-to-month,DSL,Credit Card,Yes
+8478-TTYFD,Male,0,29,18.25,Month-to-month,No,Electronic Check,No
+4969-VPREV,Male,0,35,30.78,Two Year,No,Credit Card,No
+4939-MSWBM,Male,0,70,23.21,One Year,No,Bank Transfer,No
+2909-DVTTO,Female,0,23,52.27,Month-to-month,DSL,Credit Card,Yes
+1931-IGSSF,Male,0,46,71.52,Two Year,Fiber Optic,Electronic Check,No
+7382-OYTID,Male,1,44,24.2,Month-to-month,No,Credit Card,No
+4121-RETWK,Female,0,48,56.26,Month-to-month,DSL,Electronic Check,No
+4748-VZDLB,Male,1,52,21.79,Two Year,No,Bank Transfer,No
+6929-IJGDS,Female,0,8,38.7,Two Year,DSL,Credit Card,No
+9681-CYUSU,Female,0,55,23.19,Two Year,DSL,Credit Card,No
+1287-BTJBB,Female,0,66,81.5,Month-to-month,Fiber Optic,Electronic Check,No
+3363-XQPPN,Female,0,40,65.74,One Year,Fiber Optic,Credit Card,Yes
+1244-KXAKW,Female,0,31,68.75,Month-to-month,Fiber Optic,Mailed Check,No
+9532-DGZOR,Male,0,48,18.25,One Year,No,Electronic Check,No
+3654-QAKAO,Male,0,61,42.24,Two Year,DSL,Mailed Check,No
+6300-JGBJX,Female,0,52,70.17,Month-to-month,DSL,Credit Card,No
+7553-KHRKK,Female,0,38,26.22,One Year,No,Credit Card,No
+7636-CLCJQ,Male,0,36,37.27,Month-to-month,DSL,Electronic Check,No
+3229-BQPBV,Male,0,55,69.52,Month-to-month,Fiber Optic,Electronic Check,No
+3077-TFYJJ,Female,0,13,57.74,One Year,Fiber Optic,Mailed Check,No
+6856-MXIVJ,Male,0,37,31.43,Month-to-month,DSL,Bank Transfer,No
+3350-EVPMV,Male,0,47,29.53,One Year,DSL,Electronic Check,No
+9376-TRKIP,Female,0,71,78.24,Month-to-month,Fiber Optic,Credit Card,Yes
+6593-YBLHI,Male,0,22,27.36,Two Year,No,Electronic Check,No
+5683-ZIJYB,Male,0,39,75.93,Month-to-month,Fiber Optic,Mailed Check,Yes
+6807-TGBAS,Male,0,58,79.44,Month-to-month,Fiber Optic,Credit Card,Yes
+2409-YNBOL,Male,0,30,65.81,Month-to-month,Fiber Optic,Mailed Check,No
+3172-GXUJN,Female,0,18,31.22,Two Year,DSL,Credit Card,No
+8825-XNBZL,Male,0,18,31.14,One Year,DSL,Electronic Check,Yes
+7135-FDMDV,Female,0,39,60.61,One Year,Fiber Optic,Bank Transfer,No
+5535-YAMDT,Male,0,26,49.3,Month-to-month,DSL,Credit Card,No
+8697-FCWMP,Female,0,71,69.16,Month-to-month,DSL,Bank Transfer,No
+6060-DUHSN,Female,0,7,62.43,Month-to-month,Fiber Optic,Mailed Check,Yes
+3014-NFLPQ,Male,0,69,70.9,One Year,Fiber Optic,Credit Card,No
+8148-WNGNO,Female,0,65,47.43,Month-to-month,DSL,Electronic Check,No
+6675-QIVOL,Female,0,46,71.65,Two Year,Fiber Optic,Mailed Check,No
+1609-EMTWH,Female,0,18,79.0,One Year,Fiber Optic,Electronic Check,Yes
+7911-NOKAU,Female,0,13,38.1,Month-to-month,DSL,Electronic Check,Yes
+8454-CQSNV,Female,1,25,18.25,Month-to-month,No,Credit Card,Yes
+3237-WHMTC,Male,1,8,42.81,One Year,DSL,Mailed Check,No
+1325-YVBME,Female,0,32,25.92,Month-to-month,No,Bank Transfer,Yes
+5603-YHWAT,Female,0,17,60.39,Month-to-month,DSL,Electronic Check,Yes
+8754-GOVXK,Male,0,48,26.52,Month-to-month,No,Bank Transfer,No
+3575-CTNCA,Male,0,63,41.97,One Year,DSL,Electronic Check,No
+4966-ZUOAQ,Female,0,40,84.97,One Year,Fiber Optic,Electronic Check,Yes
+8493-HPSAC,Male,1,15,87.0,Month-to-month,Fiber Optic,Electronic Check,Yes
+6594-LLTMT,Male,0,6,71.36,Month-to-month,Fiber Optic,Credit Card,Yes
+4144-GDSVS,Male,0,63,73.25,Month-to-month,Fiber Optic,Mailed Check,No
+8269-MKMMY,Male,0,8,39.87,One Year,DSL,Electronic Check,No
+2499-TOUMV,Male,0,32,84.85,Month-to-month,Fiber Optic,Electronic Check,Yes
+6162-SHTHJ,Male,1,45,45.89,Month-to-month,DSL,Mailed Check,No
+1857-PSZWK,Female,1,52,18.25,Two Year,No,Credit Card,No
+8244-ITXSP,Female,0,13,49.87,Two Year,DSL,Mailed Check,No
+7578-LOWNK,Male,0,24,92.88,Two Year,Fiber Optic,Electronic Check,No
+3657-KSFNT,Male,0,40,93.82,Two Year,Fiber Optic,Electronic Check,No
+5837-QJACH,Female,0,14,69.25,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2466-TVOXG,Male,0,70,36.64,Month-to-month,DSL,Credit Card,No
+5362-GDYLZ,Female,0,62,97.77,Month-to-month,Fiber Optic,Bank Transfer,No
+2893-NLKSU,Male,0,61,93.8,Month-to-month,Fiber Optic,Credit Card,No
+6540-NUXPY,Female,0,1,27.61,Two Year,No,Electronic Check,No
+9792-VVYTV,Female,0,66,54.45,One Year,Fiber Optic,Bank Transfer,No
+6599-QGNZK,Male,0,32,67.72,One Year,Fiber Optic,Credit Card,No
+8382-MWRKO,Male,1,13,61.88,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9504-ZYVSA,Male,1,33,66.75,Two Year,DSL,Credit Card,No
+3381-CQCPN,Male,1,32,56.69,Two Year,Fiber Optic,Bank Transfer,No
+3547-MONXY,Female,0,56,66.64,Month-to-month,DSL,Electronic Check,No
+1946-FJOUV,Male,0,24,73.73,Two Year,Fiber Optic,Electronic Check,No
+9435-ZFWYJ,Female,0,4,60.63,Month-to-month,Fiber Optic,Bank Transfer,Yes
+4590-VQRQI,Male,0,23,86.84,Month-to-month,Fiber Optic,Electronic Check,Yes
+2464-GPRFT,Female,0,29,29.55,One Year,No,Credit Card,No
+9864-ALUBD,Male,0,21,59.81,One Year,Fiber Optic,Mailed Check,No
+1643-KVZDA,Male,0,30,74.7,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8345-ICHXS,Female,1,20,91.51,Month-to-month,Fiber Optic,Electronic Check,Yes
+3339-RTKNY,Male,0,16,70.08,Two Year,Fiber Optic,Mailed Check,No
+6275-PCODE,Male,0,67,65.16,One Year,DSL,Electronic Check,No
+4622-PNZPG,Male,0,49,36.06,One Year,DSL,Electronic Check,No
+4715-VKBLL,Male,0,58,25.54,Month-to-month,DSL,Bank Transfer,No
+7365-DRZUG,Male,1,44,75.54,Month-to-month,Fiber Optic,Credit Card,No
+7396-AZZWZ,Female,0,25,18.25,Month-to-month,No,Electronic Check,Yes
+7533-FLHXV,Male,1,23,46.5,Month-to-month,DSL,Credit Card,No
+9210-EREYJ,Female,0,59,75.06,Month-to-month,Fiber Optic,Bank Transfer,No
+3080-JELVG,Male,0,1,18.25,Month-to-month,No,Electronic Check,Yes
+1904-VULWA,Male,0,15,44.54,One Year,No,Electronic Check,No
+9938-UOBTG,Female,0,52,74.95,Month-to-month,Fiber Optic,Credit Card,No
+4956-LVRCG,Female,0,58,55.37,Two Year,DSL,Credit Card,No
+1421-EZALZ,Female,0,41,56.14,Month-to-month,DSL,Electronic Check,No
+5675-RDQBX,Female,0,44,66.13,Month-to-month,DSL,Electronic Check,No
+2473-LFJYW,Female,0,4,30.49,Month-to-month,DSL,Credit Card,Yes
+6882-PNGSW,Male,0,68,23.91,Month-to-month,DSL,Mailed Check,No
+9456-ZMVEW,Female,1,7,95.69,Month-to-month,Fiber Optic,Electronic Check,Yes
+6673-UJGZO,Female,0,46,51.97,Two Year,DSL,Credit Card,No
+9134-OCSJO,Male,0,9,46.52,One Year,DSL,Electronic Check,No
+9226-FLOFM,Male,0,33,43.4,Month-to-month,DSL,Electronic Check,No
+4138-HHWZT,Female,1,33,71.27,Month-to-month,Fiber Optic,Electronic Check,Yes
+5270-DSUCM,Female,1,4,85.33,One Year,Fiber Optic,Credit Card,Yes
+9022-PMCPI,Female,0,65,57.67,One Year,Fiber Optic,Bank Transfer,No
+4899-NMUYG,Male,0,34,50.73,Month-to-month,DSL,Mailed Check,Yes
+3062-GFBIV,Female,0,64,87.38,One Year,Fiber Optic,Credit Card,Yes
+7256-ELAJK,Male,1,25,53.92,Two Year,DSL,Mailed Check,No
+2231-NHXQY,Male,1,55,44.14,One Year,DSL,Electronic Check,No
+1305-LYQZN,Male,1,9,21.97,Two Year,No,Electronic Check,No
+4917-IDYWK,Male,0,17,37.43,Two Year,No,Mailed Check,No
+6649-MKNRY,Female,0,21,81.98,Two Year,Fiber Optic,Credit Card,No
+3226-XOIHT,Male,1,60,43.06,Month-to-month,No,Mailed Check,No
+8235-NYBPC,Male,0,13,54.09,One Year,Fiber Optic,Electronic Check,Yes
+6911-PGMME,Female,0,3,55.88,One Year,DSL,Bank Transfer,Yes
+2141-RORBJ,Male,0,68,18.25,One Year,No,Credit Card,No
+3038-MROLO,Female,1,4,44.13,Two Year,DSL,Electronic Check,No
+8116-ROYWK,Male,0,7,91.51,Month-to-month,Fiber Optic,Bank Transfer,Yes
+6266-CGUZN,Female,0,26,32.97,Month-to-month,DSL,Bank Transfer,No
+5658-KWVWX,Male,0,24,100.39,Month-to-month,Fiber Optic,Electronic Check,Yes
+8669-SRLWA,Male,0,10,88.27,Month-to-month,Fiber Optic,Electronic Check,Yes
+3962-TQEZC,Female,0,13,81.95,Month-to-month,Fiber Optic,Electronic Check,Yes
+1126-CHPFM,Male,0,44,33.82,One Year,DSL,Electronic Check,No
+2366-VVPPC,Male,0,39,42.84,Month-to-month,DSL,Credit Card,Yes
+5539-MNHLW,Female,0,19,40.7,One Year,DSL,Electronic Check,No
+5086-VUZHU,Male,1,51,18.25,One Year,No,Electronic Check,No
+7040-IAFWS,Male,0,19,88.13,Month-to-month,Fiber Optic,Mailed Check,Yes
+6014-MKRWO,Female,0,52,70.15,Month-to-month,Fiber Optic,Bank Transfer,No
+4296-UYGWM,Female,1,47,42.89,One Year,DSL,Bank Transfer,No
+3987-RXSOH,Female,0,30,20.5,One Year,No,Credit Card,No
+5530-JGRPT,Female,0,46,42.43,Two Year,DSL,Mailed Check,No
+3693-IUMYU,Female,0,21,51.37,Two Year,DSL,Electronic Check,No
+8257-HPMMQ,Male,0,48,67.53,Two Year,Fiber Optic,Bank Transfer,No
+7772-QIBYZ,Female,0,62,34.22,One Year,No,Credit Card,No
+9488-FKYFF,Male,0,58,37.85,Two Year,DSL,Electronic Check,No
+7060-KNBHC,Female,0,18,44.66,Two Year,DSL,Credit Card,No
+6622-UCAXS,Male,0,59,59.32,Two Year,Fiber Optic,Mailed Check,No
+7079-QTXMC,Male,0,48,57.86,Month-to-month,DSL,Mailed Check,No
+3048-DYMQK,Female,0,63,90.91,Two Year,Fiber Optic,Electronic Check,No
+4553-YPBSW,Male,0,12,83.59,Month-to-month,Fiber Optic,Electronic Check,Yes
+5818-YPVSI,Male,0,34,77.04,One Year,Fiber Optic,Mailed Check,Yes
+8209-SABPL,Female,0,61,44.57,Month-to-month,DSL,Bank Transfer,No
+2462-RBYMF,Female,0,53,26.25,Month-to-month,DSL,Electronic Check,No
+3068-ZFIPK,Female,0,25,18.25,Month-to-month,No,Credit Card,Yes
+3598-JJYTR,Female,0,62,31.01,Month-to-month,No,Electronic Check,No
+6051-XTIOD,Male,1,4,42.83,Month-to-month,DSL,Electronic Check,Yes
+2191-IMIZD,Male,1,13,28.69,Two Year,DSL,Mailed Check,No
+1271-OCYTE,Male,0,42,28.14,Month-to-month,DSL,Electronic Check,No
+4332-TOROB,Male,0,49,82.62,Month-to-month,Fiber Optic,Electronic Check,No
+4676-MDJMJ,Male,0,56,85.49,Month-to-month,Fiber Optic,Electronic Check,Yes
+6214-IHCPN,Male,1,47,56.59,One Year,Fiber Optic,Credit Card,No
+5616-UKCEJ,Female,0,8,76.82,Month-to-month,Fiber Optic,Electronic Check,Yes
+5471-MLEJX,Male,0,55,79.65,Month-to-month,Fiber Optic,Bank Transfer,No
+9264-TGBVX,Male,0,18,18.25,Month-to-month,No,Credit Card,No
+1571-WGHGU,Male,0,35,59.88,One Year,DSL,Mailed Check,No
+2174-NZSEW,Female,1,32,40.86,Month-to-month,DSL,Electronic Check,Yes
+1734-YRTLW,Female,0,24,24.4,Month-to-month,DSL,Mailed Check,No
+5588-BYMZG,Female,0,7,19.66,Month-to-month,No,Electronic Check,Yes
+1731-JWFCZ,Female,0,13,91.42,Two Year,Fiber Optic,Credit Card,No
+3933-TESVS,Male,0,69,70.85,Month-to-month,Fiber Optic,Bank Transfer,No
+1893-OPXID,Male,0,42,32.44,One Year,DSL,Electronic Check,No
+5312-LWCWN,Male,0,31,52.54,Month-to-month,DSL,Credit Card,Yes
+8088-SFDGS,Female,0,26,48.1,Month-to-month,DSL,Electronic Check,No
+2167-OVHSH,Male,0,32,74.96,Month-to-month,Fiber Optic,Electronic Check,Yes
+4793-PTSJQ,Male,0,52,50.73,Month-to-month,DSL,Bank Transfer,No
+3220-MGJBD,Male,0,20,36.7,Month-to-month,DSL,Credit Card,Yes
+4992-FXRWF,Female,0,40,67.8,Month-to-month,Fiber Optic,Electronic Check,No
+4197-YWQNX,Female,0,59,53.73,Month-to-month,DSL,Electronic Check,No
+8037-BCKFN,Female,0,14,63.4,One Year,Fiber Optic,Electronic Check,Yes
+8090-ZPUVX,Male,1,44,64.38,Two Year,DSL,Bank Transfer,No
+2894-HSTPV,Male,0,48,36.75,Month-to-month,No,Bank Transfer,No
+6178-GIMAH,Male,0,43,61.27,One Year,Fiber Optic,Electronic Check,No
+2335-VDCCV,Male,0,16,39.71,Two Year,No,Electronic Check,No
+7380-HGAPF,Female,0,35,76.83,Two Year,Fiber Optic,Bank Transfer,No
+5267-WIKJU,Male,0,53,38.62,Month-to-month,No,Credit Card,No
+9881-DEIQC,Female,0,34,23.6,One Year,No,Credit Card,No
+2412-PCTOC,Male,1,3,72.87,Month-to-month,Fiber Optic,Mailed Check,Yes
+9307-NPQXT,Female,0,68,18.62,Month-to-month,No,Electronic Check,No
+6969-RVNRO,Male,1,5,18.25,Month-to-month,DSL,Mailed Check,Yes
+4150-FORDW,Male,0,10,86.13,Month-to-month,Fiber Optic,Electronic Check,Yes
+8943-OCOMI,Female,0,52,36.51,Month-to-month,DSL,Mailed Check,No
+9033-XHTQM,Female,0,29,86.52,Month-to-month,Fiber Optic,Electronic Check,Yes
+9737-OLNYB,Male,0,31,95.09,One Year,Fiber Optic,Bank Transfer,Yes
+2990-WYFNH,Male,0,66,68.07,Month-to-month,Fiber Optic,Bank Transfer,No
+5435-UUVCE,Male,0,69,37.36,Month-to-month,DSL,Bank Transfer,No
+8951-RZQKQ,Female,0,37,87.09,Month-to-month,Fiber Optic,Mailed Check,Yes
+9633-WBDUG,Male,0,27,39.39,Month-to-month,DSL,Credit Card,No
+2505-FQGYE,Female,0,33,90.81,One Year,Fiber Optic,Mailed Check,Yes
+8236-TPSIE,Male,0,68,36.71,Two Year,DSL,Credit Card,No
+7852-JYBIK,Male,0,59,39.26,Month-to-month,No,Bank Transfer,No
+3659-VVVBW,Male,0,64,41.33,Month-to-month,DSL,Electronic Check,No
+3925-ARGAA,Male,0,44,48.96,Two Year,DSL,Mailed Check,No
+1512-XDDRK,Female,0,49,33.79,Month-to-month,No,Bank Transfer,No
+2567-AJIWD,Female,0,53,81.14,Two Year,Fiber Optic,Credit Card,No
+8867-FPBWR,Male,0,49,57.85,Month-to-month,DSL,Bank Transfer,No
+5567-XQMXR,Male,0,66,57.53,Month-to-month,Fiber Optic,Bank Transfer,No
+3741-MQEKG,Male,0,63,40.11,Month-to-month,DSL,Mailed Check,No
+5284-JQORW,Female,0,25,22.76,Month-to-month,No,Electronic Check,No
+1498-ZBZDC,Male,1,4,65.81,Month-to-month,Fiber Optic,Electronic Check,Yes
+3118-XRJGH,Female,0,51,56.65,Two Year,DSL,Electronic Check,No
+5565-ZADNQ,Female,0,11,68.85,One Year,Fiber Optic,Mailed Check,Yes
+9243-RKUZN,Female,0,17,35.84,One Year,DSL,Electronic Check,No
+3568-OLJSX,Female,0,66,86.29,One Year,Fiber Optic,Electronic Check,No
+4199-TXFHA,Male,1,70,18.25,Month-to-month,No,Electronic Check,No
+1240-QXOGS,Male,0,69,18.25,One Year,No,Bank Transfer,No
+6077-YWCVK,Female,0,29,51.1,Month-to-month,DSL,Bank Transfer,No
+3173-SIJBA,Male,1,72,61.13,One Year,DSL,Electronic Check,No
+8325-PRWZQ,Male,0,20,46.94,Month-to-month,DSL,Mailed Check,No
+2317-NWYON,Male,0,27,55.61,One Year,Fiber Optic,Mailed Check,No
+8607-VCXWS,Female,0,8,83.22,Two Year,Fiber Optic,Electronic Check,No
+9107-BCRAT,Male,0,61,67.89,Month-to-month,Fiber Optic,Credit Card,No
+7996-FEASA,Male,0,28,35.45,Month-to-month,No,Credit Card,No
+7362-UUPLV,Male,0,70,40.44,Month-to-month,DSL,Electronic Check,No
+7681-PADJK,Male,0,3,58.73,Month-to-month,DSL,Electronic Check,Yes
+1534-GLUGL,Male,0,69,39.99,One Year,DSL,Bank Transfer,No
+6966-BNMDN,Male,0,7,36.74,Two Year,DSL,Bank Transfer,No
+9518-SBJRQ,Male,0,60,21.99,Month-to-month,DSL,Electronic Check,No
+2861-VITAV,Male,0,4,67.08,Month-to-month,Fiber Optic,Mailed Check,Yes
+5846-UZFSR,Male,1,5,47.13,One Year,DSL,Bank Transfer,Yes
+1901-MAWWZ,Male,0,11,46.21,Month-to-month,DSL,Credit Card,Yes
+7604-GOLZA,Female,0,15,82.34,Month-to-month,Fiber Optic,Electronic Check,Yes
+8118-DMWYE,Male,0,64,59.93,Two Year,DSL,Bank Transfer,No
+8996-BWZAP,Female,0,13,75.34,One Year,Fiber Optic,Electronic Check,Yes
+9997-WPNZC,Male,0,7,45.81,Month-to-month,DSL,Bank Transfer,Yes
+3460-BAIIW,Female,1,6,88.35,Month-to-month,Fiber Optic,Credit Card,Yes
+7726-CZRKG,Female,0,56,24.77,One Year,No,Credit Card,No
+1616-ANTFG,Male,1,64,33.92,One Year,DSL,Bank Transfer,No
+4081-GZBDU,Female,0,50,68.73,Two Year,Fiber Optic,Credit Card,No
+7269-QAJSO,Female,0,30,18.25,Month-to-month,No,Mailed Check,No
+6801-SLXPI,Female,0,22,63.76,Two Year,Fiber Optic,Credit Card,No
+7175-OQNRZ,Male,0,25,24.72,One Year,DSL,Electronic Check,Yes
+9321-DRGMO,Female,0,28,79.21,One Year,Fiber Optic,Credit Card,Yes
+4672-WVZAK,Female,0,39,89.54,One Year,Fiber Optic,Electronic Check,Yes
+3121-YEPKU,Male,0,67,18.25,Month-to-month,No,Mailed Check,No
+4237-IMXHN,Female,1,5,34.16,Two Year,DSL,Bank Transfer,No
+5704-QXEYB,Female,0,65,56.32,Month-to-month,DSL,Bank Transfer,No
+6471-YXIDQ,Female,0,15,39.59,Month-to-month,DSL,Electronic Check,Yes
+5212-RPHZK,Male,0,67,48.08,Two Year,DSL,Bank Transfer,No
+2364-URWXJ,Female,0,40,53.92,One Year,DSL,Mailed Check,No
+9044-QRJPT,Male,0,69,36.5,Two Year,DSL,Electronic Check,No
+3148-MRQIN,Female,1,43,36.74,Month-to-month,DSL,Bank Transfer,No
+4504-DRTXX,Female,0,1,38.92,Month-to-month,DSL,Mailed Check,Yes
+5654-KLIMO,Female,0,22,18.25,Two Year,No,Bank Transfer,No
+1154-OEWSZ,Female,0,62,50.84,Month-to-month,DSL,Bank Transfer,No
+1153-NQRUC,Male,0,26,52.21,Two Year,DSL,Credit Card,No
+1786-QLALQ,Female,0,18,45.96,Month-to-month,DSL,Bank Transfer,No
+4767-CKQWZ,Male,0,48,38.32,Two Year,No,Electronic Check,No
+4426-HTDUV,Female,0,9,71.87,Month-to-month,Fiber Optic,Electronic Check,Yes
+3349-DPXVA,Male,0,1,82.41,One Year,Fiber Optic,Credit Card,Yes
+7704-YJVPP,Female,0,9,50.83,Two Year,DSL,Mailed Check,No
+8367-GFPTP,Female,0,23,18.25,Month-to-month,No,Electronic Check,Yes
+3713-ZNGAZ,Male,0,45,88.86,One Year,Fiber Optic,Electronic Check,No
+4192-MTCTD,Male,0,2,46.54,Two Year,DSL,Bank Transfer,No
+3506-BNLQL,Male,0,14,86.7,One Year,Fiber Optic,Mailed Check,Yes
+5825-LAMNX,Male,0,38,18.25,Two Year,No,Electronic Check,No
+3941-BLZUP,Female,0,40,76.32,Month-to-month,Fiber Optic,Mailed Check,Yes
+6091-HBJIW,Male,0,63,18.25,Month-to-month,No,Electronic Check,No
+4276-WQPBT,Male,0,16,18.25,Month-to-month,No,Mailed Check,Yes
+2299-NCWLH,Male,0,6,61.91,Month-to-month,DSL,Bank Transfer,Yes
+8489-DNPSB,Female,0,3,77.34,Month-to-month,Fiber Optic,Credit Card,Yes
+2532-NFMDV,Female,0,14,27.28,One Year,DSL,Bank Transfer,No
+4089-LTVUS,Female,0,66,18.25,Month-to-month,No,Credit Card,No
+9167-GPSFT,Female,1,67,56.27,Month-to-month,DSL,Electronic Check,No
+8322-UKEPG,Male,1,31,18.25,Month-to-month,No,Electronic Check,No
+9634-EKOCZ,Female,0,33,33.54,Two Year,DSL,Bank Transfer,No
+1534-UEIOC,Male,0,1,73.24,One Year,Fiber Optic,Mailed Check,Yes
+7085-QZUHU,Female,0,44,50.63,Month-to-month,DSL,Credit Card,No
+5517-HJXCW,Male,0,15,36.26,Two Year,DSL,Bank Transfer,No
+8670-NJLFL,Male,0,37,26.69,Month-to-month,No,Credit Card,Yes
+4309-BIJZQ,Male,1,27,45.42,Two Year,DSL,Electronic Check,No
+1882-ALGDJ,Male,0,48,76.88,One Year,Fiber Optic,Mailed Check,No
+6204-VYDRE,Male,1,27,18.25,Month-to-month,DSL,Credit Card,No
+1018-BLQJB,Female,0,12,75.19,One Year,Fiber Optic,Credit Card,Yes
+1773-HSKYL,Male,0,67,41.99,One Year,DSL,Bank Transfer,No
+7984-BHZKU,Male,0,30,49.68,Month-to-month,DSL,Mailed Check,No
+1739-JUTPH,Male,0,66,18.25,Two Year,No,Mailed Check,No
+7947-JLNPV,Male,0,7,70.55,Month-to-month,Fiber Optic,Credit Card,Yes
+8124-VULRG,Female,0,34,51.4,Month-to-month,DSL,Bank Transfer,No
+7998-GIAZF,Female,0,32,92.35,Month-to-month,Fiber Optic,Credit Card,Yes
+6413-VLVLJ,Male,0,39,29.11,Month-to-month,DSL,Credit Card,No
+9569-FQSRF,Male,0,43,51.16,Month-to-month,DSL,Bank Transfer,No
+6682-JXHUX,Male,0,43,89.64,Two Year,Fiber Optic,Electronic Check,No
+1069-UYGXA,Male,0,3,53.34,Month-to-month,DSL,Bank Transfer,Yes
+9119-YTLPJ,Female,0,46,88.83,Month-to-month,Fiber Optic,Credit Card,No
+3330-JNYTJ,Female,0,32,68.48,Month-to-month,Fiber Optic,Bank Transfer,No
+9216-KWBYT,Male,0,43,89.84,Two Year,Fiber Optic,Electronic Check,No
+1231-WGHAU,Male,1,3,18.25,Two Year,No,Credit Card,No
+7401-ROAEB,Male,0,63,45.66,One Year,DSL,Bank Transfer,No
+9787-CSRVR,Male,0,40,38.97,Two Year,DSL,Electronic Check,No
+8933-XHLUJ,Male,0,18,39.45,One Year,DSL,Bank Transfer,Yes
+9534-TQKBZ,Female,1,67,24.34,Two Year,DSL,Mailed Check,No
+4235-AOMHY,Female,0,62,18.25,One Year,No,Credit Card,No
+7353-ESZWV,Male,0,10,89.12,Month-to-month,Fiber Optic,Electronic Check,Yes
+6839-ALXBU,Female,0,52,53.41,Month-to-month,Fiber Optic,Mailed Check,No
+2927-RYPEZ,Female,0,46,78.01,One Year,Fiber Optic,Electronic Check,No
+6533-VMSCZ,Female,0,55,29.41,Month-to-month,DSL,Mailed Check,No
+3663-ZZLBK,Male,0,46,64.82,Month-to-month,Fiber Optic,Electronic Check,No
+2131-RMEVL,Female,0,60,83.21,One Year,Fiber Optic,Electronic Check,No
+6092-GZZXL,Female,1,26,76.94,Two Year,Fiber Optic,Bank Transfer,No
+7159-WHIOE,Male,0,27,43.47,Month-to-month,DSL,Bank Transfer,No
+6636-KJTMI,Female,0,38,88.74,One Year,Fiber Optic,Bank Transfer,Yes
+6812-NROJX,Male,0,22,71.52,One Year,Fiber Optic,Mailed Check,Yes
+7782-GHCOP,Female,0,26,89.76,Two Year,Fiber Optic,Mailed Check,No
+2876-FADKL,Male,0,69,62.17,Two Year,Fiber Optic,Bank Transfer,No
+5516-WUPMM,Male,0,35,60.72,One Year,Fiber Optic,Bank Transfer,No
+2008-GHMWP,Female,0,66,73.34,Month-to-month,Fiber Optic,Electronic Check,No
+1989-DHPUJ,Female,0,51,22.04,Month-to-month,No,Electronic Check,No
+9075-ZEPAI,Male,0,18,34.7,Month-to-month,DSL,Credit Card,Yes
+4908-VTVXC,Male,1,43,18.69,One Year,No,Electronic Check,No
+9388-BNBMG,Female,0,12,91.38,Two Year,Fiber Optic,Credit Card,No
+3665-MPZNK,Female,0,3,70.27,One Year,Fiber Optic,Bank Transfer,Yes
+9613-DUAGX,Female,0,7,18.25,Month-to-month,No,Electronic Check,Yes
+2223-ESJKY,Female,0,6,54.08,One Year,Fiber Optic,Bank Transfer,No
+1654-FOESV,Male,0,45,47.04,Month-to-month,No,Electronic Check,No
+5402-JLVDR,Male,0,39,62.41,Month-to-month,DSL,Bank Transfer,No
+9167-DYWLB,Male,0,51,39.77,Month-to-month,DSL,Mailed Check,No
+5196-CIURK,Female,0,9,84.73,Month-to-month,Fiber Optic,Bank Transfer,Yes
+5002-YWBIN,Female,0,23,25.13,Two Year,No,Electronic Check,No
+9963-IMROJ,Male,0,12,37.25,Month-to-month,No,Credit Card,Yes
+4407-LTEBJ,Male,0,62,62.15,Month-to-month,Fiber Optic,Electronic Check,No
+8334-ZQPXC,Male,0,40,62.48,Two Year,Fiber Optic,Credit Card,No
+6289-VGZQF,Male,1,54,60.83,Month-to-month,DSL,Bank Transfer,No
+2173-DQIDG,Male,0,7,18.25,Month-to-month,No,Bank Transfer,No
+3262-BQXHW,Male,0,17,45.84,Month-to-month,DSL,Mailed Check,Yes
+3429-OOHPS,Female,1,50,74.46,Month-to-month,Fiber Optic,Credit Card,No
+6930-BWXQZ,Male,0,24,84.41,Month-to-month,Fiber Optic,Electronic Check,Yes
+4151-YOMOD,Male,0,2,76.68,Month-to-month,Fiber Optic,Electronic Check,Yes
+5573-LDCVQ,Male,0,33,73.42,One Year,Fiber Optic,Mailed Check,Yes
+7997-RYRWQ,Male,0,21,18.25,Month-to-month,No,Electronic Check,Yes
+9779-WUXDL,Male,0,53,63.06,Month-to-month,Fiber Optic,Bank Transfer,No
+8865-WVUTO,Male,1,46,20.01,Two Year,No,Credit Card,No
+7811-PEUOQ,Male,0,45,58.98,Month-to-month,DSL,Credit Card,No
+4057-EMSMR,Female,0,9,71.57,Two Year,Fiber Optic,Credit Card,No
+7349-DDTTS,Male,0,6,91.88,Month-to-month,Fiber Optic,Credit Card,Yes
+1364-LGYLU,Female,1,51,83.77,Month-to-month,Fiber Optic,Credit Card,No
+1579-BBEWJ,Female,0,35,27.72,One Year,No,Mailed Check,No
+4039-JIMGE,Female,0,53,43.06,Month-to-month,DSL,Credit Card,No
+7537-JFSUH,Male,0,19,37.46,Month-to-month,DSL,Bank Transfer,No
+7747-QGNUU,Male,0,69,95.18,One Year,Fiber Optic,Bank Transfer,No
+5144-IQEZY,Male,1,25,54.52,Month-to-month,DSL,Credit Card,No
+4645-THFKS,Male,0,11,20.33,One Year,No,Mailed Check,No
+4555-RAMNX,Male,0,17,65.39,Two Year,DSL,Electronic Check,No
+7752-KQDZL,Male,0,36,82.55,Month-to-month,Fiber Optic,Electronic Check,Yes
+7238-FYAGZ,Male,0,21,27.95,One Year,DSL,Mailed Check,Yes
+9283-PXNWT,Male,0,18,69.88,Month-to-month,Fiber Optic,Credit Card,No
+6011-FVYEX,Male,0,60,83.73,Two Year,Fiber Optic,Electronic Check,No
+2812-ROFYS,Male,0,18,63.09,Two Year,DSL,Credit Card,No
+2407-AAMCJ,Female,0,1,73.34,Two Year,DSL,Mailed Check,No
+5372-CIHCY,Male,1,14,75.31,Month-to-month,Fiber Optic,Mailed Check,Yes
+5332-FMWTT,Male,0,8,29.39,One Year,No,Credit Card,No
+5052-XWPWF,Male,1,66,37.66,Month-to-month,DSL,Electronic Check,No
+6490-UMQWI,Female,0,51,64.35,Month-to-month,Fiber Optic,Mailed Check,No
+1848-BSSXG,Male,0,60,18.25,Two Year,No,Bank Transfer,No
+9894-JJTIQ,Male,0,34,79.68,Month-to-month,Fiber Optic,Mailed Check,Yes
+5378-OBDSQ,Female,0,36,37.17,Two Year,No,Electronic Check,No
+6585-UVGQG,Male,0,62,31.31,Month-to-month,No,Electronic Check,No
+8715-HMDFY,Female,0,1,76.05,Two Year,Fiber Optic,Bank Transfer,No
+8837-LDXID,Female,0,42,89.68,Month-to-month,Fiber Optic,Electronic Check,Yes
+9498-XNERJ,Female,1,1,80.41,Month-to-month,DSL,Credit Card,Yes
+6176-SLRQX,Female,0,54,65.02,Month-to-month,Fiber Optic,Mailed Check,No
+6398-QAOIO,Male,0,47,18.25,One Year,No,Credit Card,No
+1919-CVSML,Female,0,39,79.11,Month-to-month,Fiber Optic,Mailed Check,Yes
+4392-UQMAJ,Female,0,30,87.99,One Year,Fiber Optic,Bank Transfer,No
+2070-GVRPN,Male,0,7,56.43,Month-to-month,Fiber Optic,Credit Card,Yes
+8194-RGQRL,Male,0,22,54.99,Month-to-month,DSL,Mailed Check,Yes
+2502-BGDRF,Male,0,50,18.25,Month-to-month,No,Credit Card,No
+7654-IINHS,Female,0,45,79.04,Month-to-month,Fiber Optic,Bank Transfer,No
+3594-RENDG,Male,0,72,33.97,Two Year,DSL,Credit Card,No
+4539-YLBKN,Female,0,10,18.25,Two Year,No,Credit Card,No
+5911-TFWDO,Female,0,14,61.74,Month-to-month,Fiber Optic,Electronic Check,Yes
+1087-YAGYL,Male,0,46,83.01,One Year,Fiber Optic,Mailed Check,No
+7276-LRJFL,Male,1,6,67.51,One Year,Fiber Optic,Mailed Check,No
+9038-RBJOL,Male,1,21,78.24,Month-to-month,Fiber Optic,Bank Transfer,Yes
+3064-DGISW,Male,0,62,22.35,Month-to-month,No,Credit Card,No
+1118-BFRFM,Male,0,19,60.84,Month-to-month,Fiber Optic,Credit Card,No
+4250-BLONF,Male,1,62,75.91,Month-to-month,Fiber Optic,Credit Card,No
+8857-ERCCV,Female,1,53,47.84,Month-to-month,DSL,Bank Transfer,No
+9021-JSCLP,Female,0,24,34.75,Month-to-month,No,Mailed Check,No
+5752-GMXBD,Male,0,56,62.93,One Year,DSL,Bank Transfer,No
+4209-GXQTF,Female,1,62,18.25,Month-to-month,No,Electronic Check,No
+8890-EJIMS,Female,0,34,79.26,Month-to-month,Fiber Optic,Mailed Check,No
+4557-DXCCD,Female,0,22,48.39,Month-to-month,Fiber Optic,Credit Card,No
+8160-EHPVC,Female,1,68,32.21,Month-to-month,No,Mailed Check,No
+4127-LYHMD,Female,0,57,58.17,Month-to-month,DSL,Electronic Check,No
+1845-MFQDH,Female,1,10,42.94,Two Year,Fiber Optic,Electronic Check,No
+6360-CQIBY,Male,0,66,70.93,Month-to-month,Fiber Optic,Mailed Check,No
+9257-TKZVO,Male,1,8,64.23,One Year,Fiber Optic,Electronic Check,No
+3486-CCZLX,Male,0,38,70.9,Month-to-month,Fiber Optic,Mailed Check,Yes
+2036-IYUML,Female,1,62,68.52,One Year,Fiber Optic,Mailed Check,No
+2548-XJAYH,Male,0,28,74.48,One Year,Fiber Optic,Credit Card,Yes
+4957-PMCCX,Male,0,10,33.85,Month-to-month,No,Electronic Check,Yes
+9708-ZKGUX,Male,0,45,71.24,Two Year,Fiber Optic,Credit Card,No
+4945-TBCHK,Female,0,65,63.15,Month-to-month,Fiber Optic,Mailed Check,No
+5934-MBFIT,Male,0,67,19.63,Two Year,No,Bank Transfer,No
+3785-RPYLG,Female,0,9,71.96,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2574-QMKFW,Male,0,5,43.96,Two Year,DSL,Bank Transfer,No
+6210-NFFBV,Male,0,10,67.46,One Year,Fiber Optic,Electronic Check,No
+2875-YOQHE,Male,0,12,49.35,Two Year,DSL,Mailed Check,No
+9240-TAVRO,Female,1,58,60.52,Month-to-month,DSL,Mailed Check,No
+3833-FVUES,Female,0,21,29.77,Month-to-month,DSL,Mailed Check,No
+5777-PLRWA,Female,0,21,50.41,One Year,DSL,Credit Card,No
+1821-FCBBM,Female,0,65,86.52,Two Year,Fiber Optic,Credit Card,No
+4535-EWUGM,Female,0,3,39.79,Two Year,DSL,Electronic Check,No
+3707-XZMZG,Male,0,69,60.03,Month-to-month,DSL,Credit Card,No
+1564-FEWBU,Male,0,64,44.27,One Year,DSL,Credit Card,No
+7030-ZPSIV,Female,1,49,31.49,Month-to-month,DSL,Mailed Check,No
+5732-ZSGDC,Female,0,72,29.74,Month-to-month,DSL,Mailed Check,No
+7207-TKAFZ,Male,0,17,84.42,Month-to-month,Fiber Optic,Mailed Check,Yes
+6322-AUGFN,Female,0,32,30.31,Month-to-month,No,Mailed Check,Yes
+5161-DKORA,Male,0,70,40.77,Two Year,No,Mailed Check,No
+9638-CCGAY,Female,0,21,30.05,Month-to-month,No,Electronic Check,No
+8210-FTCSB,Male,0,7,43.81,One Year,DSL,Mailed Check,Yes
+5305-LJEIB,Female,0,7,50.79,One Year,DSL,Credit Card,Yes
+2211-FJRLD,Female,0,27,45.87,Month-to-month,DSL,Bank Transfer,Yes
+1501-UQOFP,Male,0,8,71.01,Month-to-month,Fiber Optic,Electronic Check,Yes
+9880-CJENZ,Male,1,28,38.41,One Year,DSL,Credit Card,No
+6820-UMZFL,Female,0,66,54.32,Month-to-month,Fiber Optic,Electronic Check,No
+5366-PAPEC,Female,0,71,36.09,Two Year,DSL,Bank Transfer,No
+5958-MXPWK,Male,0,47,44.76,Two Year,DSL,Credit Card,No
+1148-BVFZZ,Female,0,10,18.25,Month-to-month,No,Mailed Check,Yes
+9186-FNYKH,Male,1,33,68.82,Month-to-month,Fiber Optic,Mailed Check,No
+3823-AUGFU,Male,0,7,33.05,Month-to-month,No,Bank Transfer,Yes
+9391-SVUXT,Female,0,3,91.12,One Year,Fiber Optic,Bank Transfer,Yes
+3311-ZNRYP,Male,1,14,18.25,Month-to-month,No,Electronic Check,Yes
+6785-JVPDT,Male,0,44,68.22,Month-to-month,Fiber Optic,Bank Transfer,No
+8532-VEVGW,Female,0,46,18.25,Month-to-month,No,Electronic Check,No
+4815-PFPFN,Male,0,61,38.3,Two Year,DSL,Mailed Check,No
+5468-AYIYX,Male,0,36,88.71,Month-to-month,Fiber Optic,Credit Card,Yes
+4673-SQKHW,Male,0,13,94.55,Month-to-month,Fiber Optic,Electronic Check,Yes
+7697-GJDIZ,Male,0,16,54.74,Two Year,Fiber Optic,Bank Transfer,No
+4885-BYIUA,Female,0,5,18.25,One Year,No,Bank Transfer,Yes
+7985-JTYVC,Male,0,38,18.25,One Year,No,Bank Transfer,No
+9828-ZFUBZ,Female,0,50,74.66,One Year,Fiber Optic,Electronic Check,No
+4670-BLVET,Male,0,38,69.14,Two Year,Fiber Optic,Mailed Check,No
+5631-PTAAQ,Female,0,56,79.31,One Year,Fiber Optic,Electronic Check,No
+7906-AUTMI,Male,0,63,29.96,Two Year,No,Electronic Check,No
+8938-NWKXV,Female,1,48,81.63,One Year,Fiber Optic,Electronic Check,Yes
+6611-MZMAX,Male,1,59,25.25,One Year,DSL,Credit Card,No
+6577-CXDPH,Male,1,44,74.69,Month-to-month,Fiber Optic,Electronic Check,Yes
+3063-QSVOP,Male,1,55,24.65,Month-to-month,DSL,Electronic Check,No
+2294-YBKAO,Male,0,55,95.84,One Year,Fiber Optic,Bank Transfer,No
+2603-KECMJ,Female,0,1,40.74,Month-to-month,DSL,Credit Card,Yes
+2098-RBGIJ,Female,0,8,58.6,One Year,Fiber Optic,Electronic Check,No
+4787-GQZAE,Male,0,4,68.47,Month-to-month,Fiber Optic,Electronic Check,Yes
+1175-OBIGD,Female,0,53,47.49,Two Year,DSL,Bank Transfer,No
+9867-MAXCP,Male,0,58,53.8,Month-to-month,DSL,Electronic Check,No
+8965-VDYWY,Male,0,37,90.6,Two Year,Fiber Optic,Bank Transfer,No
+2849-SAESV,Female,1,49,45.75,One Year,DSL,Electronic Check,Yes
+4799-KMTEU,Female,0,67,40.99,Month-to-month,DSL,Electronic Check,No
+6795-DDTUR,Female,0,19,30.22,Month-to-month,No,Bank Transfer,No
+2487-IRVBU,Male,1,1,29.89,Month-to-month,No,Electronic Check,Yes
+3431-LGOGV,Male,0,29,23.43,Month-to-month,No,Electronic Check,No
+9793-UQPSI,Female,0,33,31.72,Month-to-month,No,Bank Transfer,No
+7622-NQEBT,Male,0,52,37.68,Month-to-month,DSL,Mailed Check,No
+5271-NNACZ,Female,0,41,44.71,Two Year,DSL,Credit Card,No
+7073-OSTBS,Female,0,23,20.6,Month-to-month,DSL,Mailed Check,No
+8396-RPDLG,Female,0,5,38.68,One Year,No,Mailed Check,Yes
+9461-WLCEQ,Female,0,71,69.1,Month-to-month,Fiber Optic,Mailed Check,No
+9697-JJKQE,Female,0,57,61.75,One Year,DSL,Credit Card,No
+9553-IQADD,Female,1,6,67.13,Month-to-month,Fiber Optic,Credit Card,Yes
+8281-NYOFX,Male,1,49,78.63,One Year,Fiber Optic,Bank Transfer,Yes
+1681-ODRRY,Male,0,22,75.66,One Year,Fiber Optic,Electronic Check,Yes
+5016-LGPKN,Female,0,4,18.25,One Year,No,Credit Card,Yes
+5157-JFMJR,Female,1,72,80.76,Month-to-month,Fiber Optic,Mailed Check,No
+7713-PYYFM,Female,1,64,37.32,One Year,No,Bank Transfer,No
+4936-TEHLB,Male,1,37,96.48,Month-to-month,Fiber Optic,Credit Card,No
+7379-EVEMI,Female,1,31,83.91,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8456-CRLCZ,Female,0,37,18.25,Month-to-month,No,Bank Transfer,No
+3744-IZBCN,Female,0,45,18.25,Month-to-month,No,Bank Transfer,No
+5675-YSMGL,Male,0,8,58.67,Month-to-month,DSL,Bank Transfer,Yes
+3722-WWIBV,Female,0,40,33.03,One Year,DSL,Bank Transfer,No
+1808-LLOBR,Male,0,5,82.39,Month-to-month,Fiber Optic,Credit Card,Yes
+9012-NEZJL,Male,0,28,76.61,Month-to-month,Fiber Optic,Mailed Check,No
+2353-XKYBE,Female,0,9,90.82,Month-to-month,Fiber Optic,Mailed Check,Yes
+2790-FVWCM,Male,0,2,28.12,One Year,No,Electronic Check,Yes
+3073-YXUFK,Male,0,63,44.63,One Year,DSL,Mailed Check,No
+7841-QJLQD,Male,0,51,99.73,Month-to-month,Fiber Optic,Electronic Check,Yes
+8129-RUDHT,Female,0,31,54.88,One Year,DSL,Electronic Check,No
+6677-LVURK,Male,0,7,28.66,Month-to-month,No,Credit Card,Yes
+5350-HBYOI,Female,0,30,18.25,Month-to-month,No,Electronic Check,Yes
+8282-THYSE,Female,1,58,61.24,Month-to-month,Fiber Optic,Electronic Check,No
+7986-OHSWH,Female,0,3,41.89,One Year,DSL,Bank Transfer,Yes
+9159-ZSRJG,Male,0,51,57.01,One Year,Fiber Optic,Credit Card,No
+8867-IASES,Female,0,56,71.14,Month-to-month,Fiber Optic,Electronic Check,No
+8776-OPWGZ,Male,0,10,84.61,Month-to-month,Fiber Optic,Credit Card,Yes
+4935-LHEJU,Male,0,61,33.78,Month-to-month,No,Credit Card,No
+8856-ZEVOM,Male,0,50,18.25,One Year,No,Credit Card,No
+6738-WAKRR,Male,0,47,110.23,Two Year,Fiber Optic,Mailed Check,No
+9989-ZPMGA,Female,0,1,90.28,Month-to-month,Fiber Optic,Bank Transfer,Yes
+4737-PAQFB,Female,0,57,44.64,Month-to-month,DSL,Electronic Check,No
+2392-FNRFJ,Male,1,38,88.7,One Year,Fiber Optic,Electronic Check,Yes
+5753-IHJQW,Female,0,62,68.05,Two Year,Fiber Optic,Bank Transfer,No
+5541-ZFNVV,Female,0,70,48.05,Two Year,DSL,Credit Card,No
+5869-ZGLCN,Female,0,65,40.67,One Year,DSL,Electronic Check,No
+6682-WPGHR,Male,0,62,30.46,Two Year,DSL,Electronic Check,No
+1600-MUIJU,Female,0,56,51.39,Month-to-month,DSL,Credit Card,No
+4766-IOTBY,Male,0,67,74.93,Month-to-month,Fiber Optic,Credit Card,No
+9417-SZBCF,Female,0,17,75.82,Month-to-month,Fiber Optic,Credit Card,Yes
+3178-JXFWP,Male,0,8,74.67,One Year,Fiber Optic,Mailed Check,Yes
+9895-QSCRG,Male,0,60,64.22,Month-to-month,Fiber Optic,Credit Card,No
+1328-TLECK,Male,0,40,94.06,Month-to-month,Fiber Optic,Credit Card,Yes
+1120-DEARL,Female,1,62,24.98,Month-to-month,No,Bank Transfer,No
+9524-IBEMP,Male,0,41,71.8,Month-to-month,Fiber Optic,Mailed Check,No
+4170-VDKWZ,Female,0,12,18.25,Two Year,No,Bank Transfer,No
+1028-CPVOJ,Male,0,54,91.84,Month-to-month,Fiber Optic,Electronic Check,No
+3024-KPJQS,Female,0,11,86.01,Month-to-month,Fiber Optic,Electronic Check,Yes
+9961-XWBFS,Male,0,60,45.02,One Year,DSL,Credit Card,No
+8399-ZCZNY,Female,0,68,59.59,Month-to-month,Fiber Optic,Mailed Check,No
+2460-CVZRI,Male,0,46,41.91,One Year,No,Electronic Check,No
+8766-UYAUJ,Male,0,38,18.25,Two Year,No,Electronic Check,No
+5474-FWLDM,Male,1,61,18.25,Two Year,No,Mailed Check,No
+2040-HZTCL,Female,0,17,44.41,Two Year,DSL,Mailed Check,No
+5326-LBXNV,Male,0,66,79.5,Month-to-month,Fiber Optic,Electronic Check,No
+3262-EIUKE,Male,0,72,72.98,One Year,Fiber Optic,Bank Transfer,No
+9802-QBXAG,Male,0,36,34.35,Month-to-month,Fiber Optic,Credit Card,No
+4677-NESKW,Male,0,7,48.0,Month-to-month,DSL,Electronic Check,Yes
+2400-BHICB,Female,0,16,33.07,Month-to-month,No,Mailed Check,Yes
+1870-EUZET,Male,0,14,18.25,Month-to-month,No,Electronic Check,Yes
+1940-UTFTR,Male,1,25,93.73,Two Year,Fiber Optic,Electronic Check,Yes
+4457-YZFIY,Female,1,4,55.5,Month-to-month,DSL,Electronic Check,Yes
+6442-AASEM,Female,0,29,50.63,One Year,DSL,Electronic Check,Yes
+8727-YYSCL,Female,0,56,62.83,Month-to-month,Fiber Optic,Electronic Check,No
+3017-VGMYO,Male,0,6,48.35,Month-to-month,DSL,Electronic Check,Yes
+3434-UTEXH,Female,0,1,26.26,Two Year,No,Credit Card,No
+2781-AHXRT,Female,0,39,74.02,Month-to-month,Fiber Optic,Electronic Check,No
+9699-PRTLM,Female,1,1,85.7,One Year,Fiber Optic,Mailed Check,Yes
+9044-JGYNX,Male,0,63,70.67,Month-to-month,Fiber Optic,Bank Transfer,No
+5975-OLIHR,Male,1,57,41.74,Month-to-month,DSL,Credit Card,No
+7614-RMROD,Male,0,67,18.25,Month-to-month,No,Electronic Check,No
+8492-VPIJX,Female,1,65,69.59,Two Year,Fiber Optic,Electronic Check,No
+6424-RGDZE,Male,0,65,20.2,Month-to-month,No,Credit Card,No
+5155-WPCZR,Female,0,21,72.77,Month-to-month,Fiber Optic,Bank Transfer,Yes
+6660-WUNOQ,Female,0,30,72.23,Month-to-month,Fiber Optic,Credit Card,Yes
+2176-UQWYK,Female,0,33,56.09,One Year,DSL,Credit Card,No
+3233-NTSUG,Male,0,48,93.03,One Year,Fiber Optic,Credit Card,No
+6559-MRWNA,Female,0,22,59.62,One Year,Fiber Optic,Bank Transfer,No
+8910-HRIAV,Female,0,54,92.75,Month-to-month,Fiber Optic,Mailed Check,No
+8799-EBTYD,Male,0,4,83.09,Two Year,Fiber Optic,Credit Card,Yes
+5439-UKPZQ,Female,1,55,34.28,One Year,DSL,Mailed Check,No
+2030-PCZPH,Female,1,44,18.25,Two Year,No,Mailed Check,No
+3850-QURKD,Female,0,12,25.41,Two Year,No,Electronic Check,No
+8151-QIFXT,Male,0,52,25.14,One Year,DSL,Electronic Check,No
+2672-UFCTF,Female,0,65,20.96,Month-to-month,No,Credit Card,No
+8734-AEFMB,Male,0,65,51.31,Two Year,DSL,Credit Card,No
+9428-ZYNZV,Male,0,10,66.07,Two Year,Fiber Optic,Bank Transfer,No
+4782-NZXJQ,Female,0,18,27.24,Month-to-month,DSL,Credit Card,No
+4513-PXMVY,Female,0,47,24.38,Month-to-month,No,Electronic Check,No
+8795-RNREZ,Female,1,66,71.5,Two Year,DSL,Electronic Check,No
+9328-CHTVJ,Female,0,49,66.44,Month-to-month,Fiber Optic,Electronic Check,No
+6021-UCKKQ,Male,0,72,66.76,Two Year,Fiber Optic,Credit Card,No
+6085-WSLOK,Male,0,22,42.59,Month-to-month,DSL,Credit Card,Yes
+3510-RKZLB,Female,0,26,93.84,Month-to-month,Fiber Optic,Electronic Check,Yes
+5179-OTDVR,Male,0,9,25.17,Month-to-month,DSL,Credit Card,No
+4237-WZSKX,Female,0,21,84.24,Month-to-month,Fiber Optic,Electronic Check,Yes
+9314-HKERW,Female,0,63,18.25,Month-to-month,No,Electronic Check,No
+1561-NVJCI,Female,0,6,18.25,Month-to-month,No,Credit Card,Yes
+4554-KLLCU,Female,0,14,18.25,One Year,No,Bank Transfer,No
+8095-KGYUJ,Male,0,33,72.01,Two Year,Fiber Optic,Credit Card,No
+6330-PVUTL,Male,0,71,33.22,Month-to-month,DSL,Mailed Check,No
+8647-RWMED,Female,0,24,68.49,Month-to-month,Fiber Optic,Mailed Check,No
+9712-YSCEU,Female,0,51,18.25,Month-to-month,DSL,Electronic Check,No
+8111-SQQKB,Male,1,2,18.25,Month-to-month,No,Bank Transfer,Yes
+2541-VNCLD,Male,0,15,49.04,Month-to-month,DSL,Credit Card,Yes
+4083-MBBOW,Male,1,35,37.15,Month-to-month,No,Credit Card,No
+3972-QGNLQ,Female,0,36,83.76,Month-to-month,DSL,Credit Card,No
+6463-FRXEX,Male,0,39,33.09,Month-to-month,No,Electronic Check,No
+2313-HOOKV,Female,0,4,38.82,Month-to-month,DSL,Electronic Check,Yes
+9949-XARLL,Female,0,64,21.2,One Year,DSL,Credit Card,No
+6432-KHGWU,Male,0,6,81.48,Month-to-month,Fiber Optic,Credit Card,Yes
+8637-JCTJR,Female,0,57,27.57,Two Year,DSL,Electronic Check,No
+8373-RXHJV,Male,0,30,65.31,Two Year,Fiber Optic,Electronic Check,No
+4308-UHDDE,Female,0,67,85.63,Two Year,Fiber Optic,Credit Card,No
+1992-QBHGO,Female,0,15,48.53,Two Year,DSL,Electronic Check,No
+6560-EBGHG,Female,0,17,18.25,Month-to-month,No,Electronic Check,Yes
+3523-NURFD,Female,0,18,54.52,Month-to-month,Fiber Optic,Electronic Check,No
+6609-RLPYG,Female,0,19,77.55,Month-to-month,Fiber Optic,Electronic Check,Yes
+2220-CLOJZ,Female,0,69,79.03,Two Year,Fiber Optic,Credit Card,No
+7035-SPKHC,Male,0,24,93.05,Two Year,Fiber Optic,Bank Transfer,No
+2724-GNBJS,Male,0,48,18.25,Two Year,DSL,Electronic Check,No
+3105-IPSRI,Female,0,30,46.42,Month-to-month,DSL,Electronic Check,No
+5911-MJYTN,Male,0,15,86.0,One Year,Fiber Optic,Electronic Check,Yes
+4110-WOPHJ,Female,0,47,69.96,Month-to-month,Fiber Optic,Credit Card,No
+2214-DSSUO,Male,0,44,55.84,Month-to-month,Fiber Optic,Electronic Check,No
+6024-PJSVC,Male,0,27,63.9,One Year,Fiber Optic,Bank Transfer,No
+6988-IRKPB,Female,0,64,75.45,Month-to-month,Fiber Optic,Electronic Check,No
+4845-KHLBI,Male,0,41,39.16,Two Year,DSL,Electronic Check,No
+8937-AJBLW,Female,0,68,48.65,Month-to-month,DSL,Electronic Check,No
+1711-EVAOF,Male,0,5,90.35,Two Year,Fiber Optic,Electronic Check,Yes
+2259-HMSAK,Female,0,53,40.21,Month-to-month,DSL,Credit Card,No
+7643-AHEQH,Male,0,8,59.64,Two Year,DSL,Bank Transfer,No
+8777-IXWCR,Female,0,22,43.61,Two Year,DSL,Mailed Check,No
+2222-OUVTR,Male,0,7,26.07,Two Year,No,Electronic Check,No
+8490-WNXBN,Female,0,22,73.59,Month-to-month,Fiber Optic,Electronic Check,Yes
+6127-GKCQN,Male,0,46,49.38,Two Year,DSL,Electronic Check,No
+5133-HVEHB,Female,0,30,51.46,Month-to-month,DSL,Credit Card,No
+8246-LQAON,Male,0,16,82.7,Month-to-month,Fiber Optic,Electronic Check,Yes
+3355-VPIAQ,Female,0,5,75.04,Month-to-month,Fiber Optic,Bank Transfer,Yes
+5060-MUZUE,Male,0,67,35.03,Two Year,Fiber Optic,Electronic Check,No
+4845-XSYMA,Female,1,23,29.15,Month-to-month,No,Electronic Check,Yes
+7382-NHJIQ,Female,0,61,51.36,Two Year,Fiber Optic,Mailed Check,No
+9424-CKLJY,Female,0,5,37.72,One Year,DSL,Bank Transfer,Yes
+9880-QYKVD,Female,0,23,46.31,Month-to-month,Fiber Optic,Credit Card,No
+4622-UZNGX,Male,0,25,42.38,Two Year,No,Credit Card,No
+4431-AXVDL,Male,0,8,80.01,Month-to-month,Fiber Optic,Bank Transfer,Yes
+3892-TFKWD,Male,1,21,71.09,Two Year,Fiber Optic,Electronic Check,Yes
+4718-VKXAZ,Female,0,2,62.03,Month-to-month,DSL,Credit Card,Yes
+6212-GLGWG,Female,0,22,81.38,Month-to-month,Fiber Optic,Electronic Check,Yes
+5335-ZHIIB,Female,0,72,76.5,Month-to-month,Fiber Optic,Bank Transfer,No
+6494-DYXLQ,Female,1,72,26.74,Month-to-month,No,Credit Card,No
+7273-MROHO,Female,0,68,70.42,Month-to-month,Fiber Optic,Credit Card,No
+2568-TJLEI,Male,0,64,60.12,Month-to-month,Fiber Optic,Credit Card,No
+8903-PNYMW,Male,0,19,56.53,Month-to-month,DSL,Credit Card,No
+2054-EPZKV,Male,0,53,44.15,Month-to-month,DSL,Electronic Check,No
+1667-KYSCO,Female,0,52,53.89,Month-to-month,Fiber Optic,Electronic Check,No
+5070-GFCMG,Female,0,47,51.09,One Year,DSL,Electronic Check,No
+4620-WRVHQ,Female,0,54,75.49,One Year,Fiber Optic,Credit Card,No
+2075-ANQJL,Female,0,44,65.4,Two Year,DSL,Mailed Check,No
+9047-NPHWJ,Female,0,7,78.22,One Year,Fiber Optic,Electronic Check,Yes
+8548-QRTPQ,Female,0,1,18.25,One Year,No,Electronic Check,Yes
+2231-SXXHF,Female,0,63,53.52,One Year,Fiber Optic,Bank Transfer,No
+3908-IDZLL,Male,1,39,60.17,Month-to-month,DSL,Mailed Check,No
+5598-QOIGJ,Male,0,19,74.24,One Year,Fiber Optic,Bank Transfer,Yes
+3735-LYGRO,Female,1,31,18.25,Month-to-month,No,Electronic Check,Yes
+1223-FZLKT,Female,1,24,66.36,Two Year,Fiber Optic,Mailed Check,No
+1225-FXVYE,Female,0,69,60.58,One Year,DSL,Mailed Check,No
+9401-PHYZT,Male,0,65,50.66,Month-to-month,DSL,Electronic Check,No
+7558-KJXYL,Male,0,33,58.17,One Year,DSL,Mailed Check,No
+9795-FTEWI,Female,0,59,47.94,Month-to-month,DSL,Bank Transfer,No
+4385-PVNVH,Male,0,33,18.25,Month-to-month,No,Bank Transfer,No
+3835-SNGER,Male,0,32,43.44,Month-to-month,No,Bank Transfer,No
+9353-KVHAV,Male,0,59,40.31,One Year,DSL,Mailed Check,No
+2963-BRGZQ,Female,0,41,54.65,One Year,DSL,Credit Card,No
+4061-WNXGV,Male,0,12,58.01,Two Year,DSL,Electronic Check,No
+9101-TBQLL,Male,1,11,22.08,Month-to-month,No,Mailed Check,Yes
+5607-RMLQD,Female,0,19,61.64,Month-to-month,Fiber Optic,Electronic Check,No
+2726-WJKFF,Female,1,54,66.86,One Year,Fiber Optic,Credit Card,No
+5584-OBDEQ,Male,0,57,83.13,Month-to-month,Fiber Optic,Credit Card,No
+5647-SCRUS,Female,1,42,81.41,One Year,Fiber Optic,Electronic Check,Yes
+4391-SOFPH,Male,0,71,90.61,Month-to-month,Fiber Optic,Electronic Check,No
+3739-PKGQQ,Male,0,31,58.67,Month-to-month,DSL,Mailed Check,No
+1877-WAQDU,Female,0,52,63.56,Month-to-month,Fiber Optic,Bank Transfer,No
+1292-TXWYG,Female,0,2,92.32,One Year,Fiber Optic,Credit Card,Yes
+3686-JQGAG,Male,1,38,32.69,Month-to-month,DSL,Bank Transfer,No
+1889-XKILC,Female,0,32,52.14,Month-to-month,DSL,Credit Card,No
+5542-DDYMW,Female,1,10,104.06,Month-to-month,Fiber Optic,Bank Transfer,Yes
+5690-JEGXP,Male,0,8,78.75,Month-to-month,Fiber Optic,Electronic Check,Yes
+8520-LBGKM,Male,0,20,53.65,Month-to-month,Fiber Optic,Bank Transfer,Yes
+8710-BGOYK,Male,1,20,18.25,Month-to-month,No,Mailed Check,No
+1028-BPGME,Male,0,9,71.1,One Year,DSL,Bank Transfer,No
+6755-SGFHM,Male,0,72,42.51,Month-to-month,DSL,Electronic Check,No
+7372-BIKXF,Male,1,15,60.92,One Year,DSL,Mailed Check,No
+1572-ZGYGS,Female,1,63,63.52,One Year,Fiber Optic,Mailed Check,No
+1325-KKGBS,Female,1,21,70.73,Month-to-month,Fiber Optic,Electronic Check,Yes
+2721-FQYEG,Male,1,5,72.41,Month-to-month,Fiber Optic,Mailed Check,Yes
+4808-ASFRJ,Female,0,35,68.41,Two Year,DSL,Credit Card,No
+1091-KAAME,Female,0,68,71.33,Month-to-month,Fiber Optic,Electronic Check,No
+9128-TCRIN,Male,0,48,18.25,Month-to-month,No,Electronic Check,No
+9990-QWNDE,Female,1,62,50.58,Month-to-month,No,Credit Card,No
+8065-UQVYB,Female,0,35,24.73,One Year,No,Credit Card,Yes
+6622-VEDDF,Male,0,70,82.86,One Year,Fiber Optic,Electronic Check,No
+6780-MVEWY,Female,0,21,18.25,Two Year,No,Electronic Check,No
+1665-WGTAN,Female,0,39,48.09,Two Year,DSL,Electronic Check,No
+2079-DQUNP,Male,0,34,45.23,Month-to-month,DSL,Credit Card,No
+8951-XTHXC,Female,1,15,33.4,Month-to-month,DSL,Electronic Check,Yes
+8233-OVJRV,Female,0,6,83.02,Month-to-month,Fiber Optic,Electronic Check,Yes
+7256-MAEZM,Female,0,66,18.25,Month-to-month,No,Credit Card,No
+7554-YNXCO,Male,0,56,33.32,Month-to-month,DSL,Credit Card,No
+5798-NLLKQ,Male,0,49,89.54,Month-to-month,Fiber Optic,Bank Transfer,No
+3855-QUYWT,Female,0,1,66.29,Month-to-month,Fiber Optic,Bank Transfer,Yes
+5543-KYYBJ,Female,0,65,18.25,Month-to-month,No,Bank Transfer,No
+2353-KFDXL,Male,1,28,76.08,Month-to-month,Fiber Optic,Bank Transfer,No
+3934-WZYME,Male,0,20,18.25,Two Year,No,Mailed Check,No
+9325-AFRVI,Female,0,48,53.29,One Year,DSL,Credit Card,No
+4671-YOZHS,Male,0,72,47.11,Two Year,DSL,Electronic Check,No
+9444-FVCJA,Female,0,65,56.92,Month-to-month,Fiber Optic,Bank Transfer,No
+6435-NDZLF,Female,0,51,66.18,Month-to-month,Fiber Optic,Bank Transfer,Yes
+4241-RGGKD,Male,0,43,34.88,Month-to-month,DSL,Credit Card,No
+2587-AMRIZ,Male,0,49,69.44,Month-to-month,Fiber Optic,Bank Transfer,No
+6783-IWIJB,Female,0,25,76.34,Month-to-month,Fiber Optic,Mailed Check,Yes
+4301-OCKFC,Female,1,41,78.68,Two Year,Fiber Optic,Credit Card,No
+2079-KOMTJ,Male,0,71,18.25,Two Year,DSL,Bank Transfer,No
+8982-YRRGO,Female,0,64,87.3,Month-to-month,Fiber Optic,Mailed Check,No
+4985-RTIXB,Male,0,61,73.91,Month-to-month,Fiber Optic,Credit Card,Yes
+6991-TBKZG,Male,1,12,31.56,Month-to-month,DSL,Credit Card,Yes
+3653-JEKAB,Male,0,69,86.43,Month-to-month,Fiber Optic,Mailed Check,No
+5864-SBUTW,Male,1,14,19.73,Month-to-month,DSL,Electronic Check,Yes
+3196-XDLVT,Male,0,34,26.09,Month-to-month,DSL,Electronic Check,No
+2309-AXNDE,Female,0,48,100.55,Month-to-month,Fiber Optic,Mailed Check,No
+9215-WMPXM,Male,0,61,46.76,Month-to-month,DSL,Credit Card,No
+3711-VZBPF,Male,0,35,18.25,Month-to-month,No,Mailed Check,No
+1946-CKEQZ,Male,0,65,76.3,Month-to-month,Fiber Optic,Electronic Check,No
+2308-KCTJJ,Male,0,59,19.82,Month-to-month,No,Credit Card,No
+5811-OJJZS,Male,1,36,45.43,Two Year,DSL,Electronic Check,No
+5480-XZJBQ,Male,1,19,80.87,Month-to-month,Fiber Optic,Bank Transfer,No
+1669-XGGTI,Male,0,42,42.62,Two Year,DSL,Electronic Check,No
+1109-QAITU,Female,0,69,26.26,Two Year,No,Electronic Check,No
+7499-HMDII,Female,0,19,73.1,Two Year,Fiber Optic,Electronic Check,No
+3047-VRLJK,Female,0,39,35.15,One Year,DSL,Credit Card,No
+4238-IFSPO,Female,0,69,18.25,One Year,No,Bank Transfer,No
+3511-EPASE,Male,1,52,90.83,Two Year,Fiber Optic,Electronic Check,No
+1486-SVEQZ,Female,1,12,52.77,Month-to-month,DSL,Electronic Check,Yes
+3261-HABOT,Male,0,47,87.44,Month-to-month,Fiber Optic,Electronic Check,No
+7843-RKYJX,Female,0,36,75.05,Two Year,Fiber Optic,Mailed Check,No
+2667-EDMYM,Female,0,63,47.71,One Year,DSL,Electronic Check,No
+2425-XBPAZ,Male,0,51,72.86,Two Year,Fiber Optic,Electronic Check,No
+2490-ICYGJ,Male,0,43,58.89,One Year,DSL,Mailed Check,No
+1832-JUIOO,Female,0,34,70.86,Two Year,Fiber Optic,Credit Card,No
+1440-EIZVI,Female,0,49,63.19,One Year,Fiber Optic,Credit Card,No
+6190-XWLYI,Female,0,18,81.26,One Year,Fiber Optic,Credit Card,Yes
+4262-IQASF,Female,0,61,73.17,Month-to-month,Fiber Optic,Mailed Check,No
+8972-BIZND,Male,0,57,48.0,Two Year,DSL,Electronic Check,No
+6539-UOHZD,Female,1,5,53.53,Two Year,DSL,Mailed Check,No
+8727-UDPVL,Female,0,24,38.05,Two Year,DSL,Mailed Check,No
+1818-HFJER,Female,0,64,72.37,One Year,Fiber Optic,Credit Card,No
+6641-JGRAG,Female,0,59,71.28,Month-to-month,Fiber Optic,Credit Card,No
+8232-ODTJW,Female,0,38,37.44,Month-to-month,No,Credit Card,No
+7523-NPABG,Male,0,33,45.17,Two Year,DSL,Electronic Check,No
+9974-QWPMK,Male,1,10,76.88,One Year,Fiber Optic,Electronic Check,Yes
+3956-NKJCQ,Male,0,37,61.12,Month-to-month,Fiber Optic,Mailed Check,No
+7458-REFQK,Male,1,11,83.77,Month-to-month,Fiber Optic,Bank Transfer,Yes
+4091-PIBEA,Male,0,24,27.14,Two Year,No,Bank Transfer,No
+4203-DVZYC,Female,0,71,34.98,Two Year,DSL,Credit Card,No
+8382-LJBKJ,Male,1,21,68.08,Two Year,DSL,Bank Transfer,No
+4349-FRBBJ,Male,1,20,79.05,One Year,Fiber Optic,Electronic Check,Yes
+1583-PRMOU,Female,1,10,37.52,Month-to-month,DSL,Credit Card,Yes
+8083-HJNER,Male,0,47,44.97,Month-to-month,DSL,Credit Card,No
+6285-KUKTT,Male,1,47,40.58,Month-to-month,DSL,Electronic Check,No
+1788-RYRJB,Male,0,15,63.53,Two Year,DSL,Mailed Check,No
+6273-INSJW,Male,1,44,86.2,Month-to-month,Fiber Optic,Electronic Check,Yes
+8612-FNDZO,Female,0,62,50.45,One Year,DSL,Bank Transfer,No
+5240-SSQFK,Female,0,6,95.6,Month-to-month,Fiber Optic,Electronic Check,Yes
+5047-YHKGZ,Male,1,66,62.54,Month-to-month,Fiber Optic,Credit Card,No
+5663-VYSZJ,Female,0,4,84.31,Two Year,Fiber Optic,Bank Transfer,No
+1680-DWOMY,Male,0,23,28.57,Month-to-month,No,Bank Transfer,No
+9001-BPIMC,Female,0,13,42.23,One Year,DSL,Mailed Check,No
+9872-MUVBH,Female,0,31,19.29,Month-to-month,No,Electronic Check,No
+5922-IPBFV,Female,0,16,86.08,Month-to-month,Fiber Optic,Mailed Check,Yes
+7521-EIAIJ,Female,0,41,85.2,Month-to-month,Fiber Optic,Credit Card,No
+3486-DCJOK,Female,1,1,57.93,Month-to-month,Fiber Optic,Mailed Check,Yes
+3317-FLMQP,Female,0,12,96.8,One Year,Fiber Optic,Credit Card,Yes
+8842-BKICR,Female,0,56,35.71,Month-to-month,No,Electronic Check,No
+2293-BQVZH,Female,0,50,18.62,Month-to-month,No,Electronic Check,No
+8849-ZRYSH,Female,0,20,35.51,Month-to-month,DSL,Mailed Check,Yes
+6255-CCLVQ,Female,0,66,58.33,One Year,DSL,Mailed Check,No
+5323-QNSIU,Female,0,36,80.96,Two Year,Fiber Optic,Electronic Check,No
+8844-KTCUO,Male,0,38,30.6,Month-to-month,No,Credit Card,No
+5810-THDLH,Female,1,22,51.85,One Year,DSL,Bank Transfer,No
+1869-OLPPU,Male,0,61,89.57,One Year,Fiber Optic,Mailed Check,Yes
+9627-TDKMI,Female,0,50,85.27,One Year,Fiber Optic,Mailed Check,No
+4587-LIMPZ,Male,0,59,68.59,Month-to-month,Fiber Optic,Mailed Check,No
+9297-MGZSX,Male,0,20,67.89,One Year,Fiber Optic,Mailed Check,No
+8024-MMZUB,Male,0,36,79.27,One Year,Fiber Optic,Mailed Check,Yes
+4849-VMZIA,Female,1,15,49.48,One Year,No,Electronic Check,Yes
+9333-PTOAQ,Female,0,62,73.2,One Year,Fiber Optic,Mailed Check,No
+8325-MOPPB,Female,0,3,79.36,Two Year,Fiber Optic,Credit Card,No
+9234-HTCLT,Female,0,5,55.74,Month-to-month,DSL,Mailed Check,Yes
+8631-UQKQS,Male,0,56,69.97,Two Year,Fiber Optic,Credit Card,No
+8413-ALORW,Female,1,31,54.57,Month-to-month,DSL,Electronic Check,Yes
+5701-AMOGO,Female,0,35,45.17,One Year,DSL,Credit Card,No
+5083-JNFNX,Female,0,71,90.0,Month-to-month,Fiber Optic,Credit Card,No
+3296-VLKYT,Female,0,70,63.66,Month-to-month,Fiber Optic,Electronic Check,No
+9853-TAHYN,Female,0,26,102.77,One Year,Fiber Optic,Bank Transfer,Yes
+6985-YWEWY,Female,0,1,41.25,One Year,DSL,Credit Card,Yes
+2543-PVPMT,Female,0,7,81.26,Month-to-month,Fiber Optic,Bank Transfer,Yes
+6902-AVCFV,Female,0,36,75.06,Month-to-month,Fiber Optic,Bank Transfer,Yes
+9529-CJQGO,Male,0,25,62.06,Month-to-month,Fiber Optic,Electronic Check,No
+1730-YKQEG,Male,0,59,55.0,Two Year,DSL,Mailed Check,No
+3130-YXOCO,Female,0,61,71.83,Two Year,Fiber Optic,Credit Card,No
+3916-WLTEC,Female,1,29,28.31,Month-to-month,No,Electronic Check,Yes
+7265-IGZBW,Female,0,18,35.34,Two Year,DSL,Credit Card,No
+3810-UPIMS,Female,1,41,41.88,Two Year,DSL,Credit Card,No
+8999-TQFDA,Male,0,19,71.47,Month-to-month,Fiber Optic,Electronic Check,Yes
+6310-SIMHW,Male,1,4,81.61,One Year,Fiber Optic,Bank Transfer,Yes
+9812-OKLND,Female,0,65,78.69,Month-to-month,Fiber Optic,Credit Card,No
+5512-XDSIJ,Male,0,41,72.88,One Year,Fiber Optic,Bank Transfer,Yes
+2379-TIMLK,Male,0,15,70.56,Month-to-month,Fiber Optic,Credit Card,Yes
+8819-RLPET,Female,0,54,78.78,Month-to-month,Fiber Optic,Bank Transfer,No
+9459-UYKIR,Female,0,64,47.37,Month-to-month,DSL,Electronic Check,No
+2725-YCTQN,Female,0,72,46.55,Month-to-month,DSL,Mailed Check,No
+2232-YHEEI,Male,1,15,98.63,Two Year,Fiber Optic,Electronic Check,No
+9338-WIVRP,Male,0,50,51.62,Month-to-month,DSL,Credit Card,No
+9480-BNNAZ,Female,0,22,45.09,Month-to-month,No,Electronic Check,Yes
+2721-YPOZO,Female,0,18,21.17,Two Year,No,Electronic Check,No
+2195-PNXOW,Male,0,2,21.42,Month-to-month,No,Bank Transfer,Yes
+2306-JCWQH,Male,0,36,18.25,Month-to-month,No,Electronic Check,Yes
+1909-UJADA,Female,0,20,78.62,Two Year,Fiber Optic,Bank Transfer,Yes
+2695-TOMBS,Male,0,16,18.25,Two Year,No,Electronic Check,No
+9855-MXKVO,Female,0,67,39.38,Month-to-month,DSL,Bank Transfer,No
+3825-IITAQ,Female,1,30,22.2,Month-to-month,DSL,Credit Card,No
+2789-ROFGQ,Male,0,55,92.59,Two Year,Fiber Optic,Electronic Check,No
+4653-HLUNL,Male,1,66,40.4,Month-to-month,DSL,Mailed Check,No
+6494-JVTOG,Male,0,26,39.7,Month-to-month,No,Electronic Check,No
+4129-IJJPG,Female,0,57,73.85,Month-to-month,Fiber Optic,Electronic Check,No
+7811-EWCRK,Female,0,69,82.74,Month-to-month,Fiber Optic,Credit Card,No
+4534-UTEXL,Female,0,2,45.89,One Year,DSL,Bank Transfer,Yes
+2774-IGJWM,Female,0,56,79.98,One Year,Fiber Optic,Bank Transfer,No
+4239-LVXSZ,Female,0,62,32.89,Two Year,DSL,Electronic Check,No
+7361-APVQY,Female,0,34,36.19,One Year,No,Mailed Check,No
+8741-RKRGR,Male,0,56,40.6,Month-to-month,DSL,Credit Card,No
+7981-GWVJK,Female,1,55,86.11,Month-to-month,Fiber Optic,Electronic Check,Yes
+1364-IGIMZ,Female,0,20,27.47,Two Year,DSL,Bank Transfer,No
+9160-UTBYC,Female,0,50,35.95,Month-to-month,DSL,Mailed Check,No
+1773-MUATS,Female,0,25,79.46,Month-to-month,Fiber Optic,Bank Transfer,Yes
+6344-UVBON,Male,0,25,43.04,Two Year,DSL,Electronic Check,No
+7802-KOFTI,Female,0,53,80.48,One Year,Fiber Optic,Bank Transfer,No
+8012-TBFZR,Male,0,14,47.49,Month-to-month,DSL,Electronic Check,Yes
+1603-WSIUX,Male,0,60,66.94,Two Year,DSL,Bank Transfer,No
+4770-FNZXM,Female,1,43,81.48,Two Year,Fiber Optic,Mailed Check,No
+9978-UZSXZ,Female,0,62,39.81,Month-to-month,DSL,Bank Transfer,No
+4756-NXRLD,Male,0,69,70.28,Two Year,Fiber Optic,Bank Transfer,No
+6392-DLMDJ,Male,0,63,36.45,Month-to-month,No,Mailed Check,No
+6086-COBYY,Female,0,2,26.66,Month-to-month,DSL,Credit Card,Yes
+7576-FZHCY,Male,0,54,51.71,Two Year,DSL,Bank Transfer,No
+8313-VAPGC,Female,0,16,31.61,Two Year,DSL,Electronic Check,No
+4574-DIESO,Female,0,55,88.31,Month-to-month,Fiber Optic,Credit Card,No
+9741-RSXOZ,Male,0,43,69.81,Month-to-month,Fiber Optic,Credit Card,No
+6769-FNQIS,Female,0,61,81.31,Month-to-month,Fiber Optic,Bank Transfer,No
+5893-EWGST,Female,0,38,75.45,One Year,Fiber Optic,Mailed Check,Yes
+2785-GXBYW,Female,0,45,28.36,Month-to-month,DSL,Mailed Check,No
+8727-MHFFI,Male,0,51,82.68,Month-to-month,Fiber Optic,Credit Card,No
+5890-KEYQT,Male,0,42,66.35,Month-to-month,Fiber Optic,Bank Transfer,No
+1986-OYONM,Male,0,24,84.62,Month-to-month,Fiber Optic,Bank Transfer,Yes
+1906-MZVXI,Female,1,30,18.25,Month-to-month,No,Electronic Check,No
+8939-QNXRK,Male,1,37,77.9,Two Year,Fiber Optic,Electronic Check,No
+4081-IYCVW,Male,0,53,22.47,Month-to-month,No,Credit Card,No
+3829-ZYOBX,Male,0,63,37.77,Month-to-month,DSL,Bank Transfer,No
+2741-PGDRX,Female,0,11,61.56,Two Year,DSL,Mailed Check,No
+2690-EFGOZ,Female,0,23,45.4,One Year,DSL,Electronic Check,No
+2088-XDYAK,Male,0,50,69.94,Month-to-month,Fiber Optic,Bank Transfer,No
+5490-JQDXO,Male,0,55,48.59,Month-to-month,DSL,Credit Card,No
+9431-UMIKK,Male,0,55,27.53,One Year,DSL,Bank Transfer,No
+5725-FMVXV,Female,0,4,104.42,Month-to-month,Fiber Optic,Mailed Check,Yes
+8002-RTNOZ,Male,0,54,31.97,One Year,DSL,Mailed Check,No
+5537-DBGJP,Female,0,61,51.62,Month-to-month,DSL,Electronic Check,No
+1713-RQUMA,Female,0,5,45.73,Month-to-month,DSL,Electronic Check,Yes
+9768-OAFYZ,Female,0,18,36.17,Month-to-month,No,Electronic Check,Yes
+9652-AEIYQ,Male,0,44,47.14,One Year,DSL,Credit Card,No
+6167-HQOXA,Male,0,31,67.34,Two Year,Fiber Optic,Bank Transfer,No
+7411-EXFYA,Female,0,21,52.7,Month-to-month,Fiber Optic,Credit Card,No
+1256-JJCQS,Female,0,47,53.64,Month-to-month,Fiber Optic,Bank Transfer,No
+3460-RBIXQ,Female,0,30,42.14,Month-to-month,DSL,Credit Card,Yes
+5515-QQLTR,Female,0,55,91.44,Month-to-month,Fiber Optic,Credit Card,No
+7786-KYRDQ,Male,0,68,54.93,Two Year,Fiber Optic,Bank Transfer,No
+8345-ENJOA,Male,0,69,97.19,Month-to-month,Fiber Optic,Bank Transfer,No
+5943-KWTFX,Female,0,41,58.04,Two Year,DSL,Electronic Check,No
+1636-VPBAX,Female,0,45,28.82,One Year,DSL,Bank Transfer,No
+1712-VLQYO,Female,0,30,18.25,Two Year,No,Bank Transfer,No
+8773-SVJZL,Male,0,45,63.19,One Year,Fiber Optic,Bank Transfer,No
+7957-IMCUN,Female,0,45,78.59,Month-to-month,Fiber Optic,Mailed Check,Yes
+8939-TWYKP,Male,0,45,74.33,Month-to-month,Fiber Optic,Mailed Check,No
+2845-WQMKC,Female,0,55,20.88,Month-to-month,No,Mailed Check,No
+2509-VUKPS,Male,0,59,68.94,Month-to-month,Fiber Optic,Bank Transfer,No
+8714-DPPUZ,Male,0,5,77.14,Month-to-month,Fiber Optic,Credit Card,Yes
+4960-DSZQM,Female,0,32,32.05,Month-to-month,No,Bank Transfer,No
+8833-VWZXA,Male,0,6,73.46,Two Year,Fiber Optic,Electronic Check,No
+4499-DKEBQ,Male,0,26,37.05,Month-to-month,DSL,Electronic Check,No
+7823-FUIMK,Male,1,37,56.91,One Year,DSL,Electronic Check,Yes
+2025-JLHKJ,Male,0,13,72.34,Two Year,Fiber Optic,Electronic Check,No
+8372-YQGXC,Female,1,69,28.62,Two Year,No,Bank Transfer,No
+4741-TMSGI,Female,0,25,73.8,Month-to-month,Fiber Optic,Mailed Check,Yes
+4026-MVHVR,Female,0,13,88.02,Month-to-month,Fiber Optic,Electronic Check,Yes
+3620-WBRRK,Female,0,20,89.8,Month-to-month,Fiber Optic,Mailed Check,Yes
+4872-NPKAG,Female,0,72,89.38,Month-to-month,Fiber Optic,Electronic Check,No
+5092-PNONU,Male,0,60,68.38,Month-to-month,Fiber Optic,Electronic Check,No
+3666-PSQZF,Male,0,21,38.25,Two Year,DSL,Bank Transfer,No
+4888-IRQLW,Male,0,61,32.48,Month-to-month,No,Credit Card,No
+1565-VEKDD,Male,0,26,74.23,Month-to-month,Fiber Optic,Electronic Check,Yes
+6890-ZXWYQ,Female,0,54,74.59,Two Year,Fiber Optic,Electronic Check,No
+3982-ZDWML,Female,0,42,36.66,Month-to-month,DSL,Bank Transfer,No
+3580-SUTRK,Male,0,11,61.91,Month-to-month,DSL,Electronic Check,Yes
+5019-CQLJH,Female,0,37,87.49,One Year,Fiber Optic,Credit Card,Yes
+4022-EDZUT,Male,0,11,73.57,Month-to-month,Fiber Optic,Bank Transfer,Yes
+2074-UDOQL,Male,0,27,67.26,One Year,Fiber Optic,Electronic Check,No
+2986-JOJXW,Female,0,34,66.72,Month-to-month,Fiber Optic,Mailed Check,No
+3176-CUZLA,Female,0,38,76.6,Two Year,Fiber Optic,Electronic Check,No
+8234-ESYAD,Female,0,61,26.64,Month-to-month,No,Credit Card,No
+5284-ZZDQN,Female,0,53,34.65,Month-to-month,DSL,Credit Card,No
+7129-AVPCW,Female,0,65,60.06,One Year,Fiber Optic,Mailed Check,No
+8400-WDUEK,Female,0,3,75.96,Month-to-month,Fiber Optic,Bank Transfer,Yes
+6241-CFXKI,Female,1,67,85.38,Month-to-month,Fiber Optic,Credit Card,No
+3588-OWCAT,Male,1,28,75.89,Month-to-month,Fiber Optic,Electronic Check,Yes
+4218-NQVNQ,Female,0,14,72.01,Month-to-month,Fiber Optic,Credit Card,Yes
+8034-NLPAM,Male,0,52,18.25,Month-to-month,No,Bank Transfer,No
+5150-SFGAA,Male,0,30,37.39,One Year,DSL,Bank Transfer,Yes
+7468-FPYPN,Female,0,58,85.54,One Year,Fiber Optic,Mailed Check,No
+1864-MTJXJ,Male,0,54,29.96,One Year,DSL,Electronic Check,No
+6672-MCRTB,Female,0,69,66.27,Month-to-month,DSL,Mailed Check,No
+4483-SWMMA,Male,0,15,76.02,Month-to-month,Fiber Optic,Mailed Check,Yes
+4041-AXEXC,Male,0,38,25.96,One Year,DSL,Bank Transfer,No
+9123-GXVMW,Male,0,14,28.04,Two Year,No,Bank Transfer,No
+7429-RXUGA,Female,0,57,27.4,Month-to-month,No,Bank Transfer,No
+7107-HOTDB,Male,0,59,39.75,Month-to-month,DSL,Mailed Check,No
+4012-AYEFB,Male,1,8,86.27,Month-to-month,Fiber Optic,Electronic Check,Yes
+5729-ZADGV,Male,0,72,67.56,Month-to-month,Fiber Optic,Credit Card,No
+7655-ZAAHT,Female,0,19,29.58,One Year,No,Credit Card,Yes
+1527-UMWXZ,Male,0,32,74.58,Month-to-month,Fiber Optic,Mailed Check,Yes
+6206-RTJLA,Female,0,29,41.6,One Year,DSL,Credit Card,No
+3888-CSZIJ,Male,0,41,91.12,Month-to-month,Fiber Optic,Credit Card,No
+1690-PXRNC,Male,1,45,86.8,Month-to-month,Fiber Optic,Electronic Check,Yes
+6873-XIMBG,Male,0,13,61.71,Two Year,Fiber Optic,Bank Transfer,No
+4695-USYOV,Female,0,27,26.56,Month-to-month,No,Electronic Check,No
+5512-UGTHJ,Male,0,19,44.72,Month-to-month,No,Mailed Check,No
+6640-YYABS,Male,0,26,91.43,Two Year,Fiber Optic,Credit Card,No
+2773-TJIJF,Male,1,53,64.09,Two Year,Fiber Optic,Credit Card,No
+3576-YFDTC,Male,1,51,41.15,One Year,No,Credit Card,No
+6969-ZXDHQ,Female,0,37,56.16,Month-to-month,DSL,Bank Transfer,No
+1734-EMYAM,Male,0,9,32.42,Month-to-month,DSL,Electronic Check,Yes
+5099-VZXNC,Male,0,52,47.49,Two Year,DSL,Electronic Check,No
+4872-WLKXH,Male,0,54,27.73,Month-to-month,No,Electronic Check,No
+5261-VBSTT,Male,0,3,62.08,Two Year,Fiber Optic,Credit Card,No
+1544-JPDKP,Female,0,69,53.47,Month-to-month,DSL,Electronic Check,No
+4130-TAPSU,Male,1,8,51.16,Month-to-month,No,Credit Card,Yes
+6397-IIIQL,Male,0,14,91.38,Two Year,Fiber Optic,Credit Card,No
+5088-MHPRA,Female,1,3,23.94,Month-to-month,No,Bank Transfer,Yes
+5299-FIWEP,Male,0,24,41.62,Month-to-month,DSL,Electronic Check,No
+8953-QRASV,Male,0,13,78.94,Month-to-month,Fiber Optic,Electronic Check,Yes
+2159-CZYZE,Male,1,43,63.3,Month-to-month,Fiber Optic,Electronic Check,No
+5775-SRRUA,Female,0,29,69.27,Month-to-month,Fiber Optic,Credit Card,No
+7766-RYGPP,Male,1,72,51.46,Month-to-month,Fiber Optic,Electronic Check,No
+8205-IGNKU,Female,0,51,27.21,Month-to-month,No,Mailed Check,No
+2854-PYFVP,Female,0,42,70.95,One Year,Fiber Optic,Credit Card,No
+7963-PLQEY,Female,1,31,29.42,Month-to-month,No,Electronic Check,Yes
+7839-ELICC,Female,0,63,46.44,Two Year,DSL,Credit Card,No
+7176-YVRXL,Female,1,26,32.87,Month-to-month,DSL,Credit Card,Yes
+5584-RRGDM,Female,1,18,47.41,One Year,DSL,Credit Card,No
+2040-XBNCE,Female,0,57,66.44,Month-to-month,Fiber Optic,Electronic Check,No
+2677-CWGRM,Male,0,7,94.87,One Year,Fiber Optic,Electronic Check,Yes
+6052-WVJYM,Male,0,48,18.25,Two Year,No,Electronic Check,No
+5648-BWEVQ,Female,0,60,69.36,Two Year,Fiber Optic,Bank Transfer,No
+4683-QITBX,Female,0,33,62.84,One Year,Fiber Optic,Mailed Check,No
+5218-VKMHA,Female,0,3,61.8,Month-to-month,Fiber Optic,Credit Card,Yes
+8632-LDUMI,Female,0,4,45.36,Two Year,DSL,Mailed Check,No
+7010-GWXEE,Female,0,4,30.05,Two Year,DSL,Electronic Check,No
+5637-IFYSP,Female,0,42,72.75,Two Year,Fiber Optic,Electronic Check,No
+9457-PEOMM,Male,0,9,80.16,Month-to-month,Fiber Optic,Credit Card,Yes
+4359-MONHK,Male,0,51,69.92,Two Year,Fiber Optic,Electronic Check,No
+1209-XDZJA,Female,1,17,48.56,Month-to-month,Fiber Optic,Electronic Check,Yes
+2284-MAWHC,Female,0,17,91.01,Month-to-month,Fiber Optic,Bank Transfer,Yes
+3787-COHCG,Female,0,20,78.2,Month-to-month,Fiber Optic,Electronic Check,Yes
+1849-KKQFH,Male,0,14,25.34,Month-to-month,No,Credit Card,Yes
+2472-JYSCD,Female,0,22,42.22,One Year,DSL,Electronic Check,No
+8978-OAIKS,Male,1,52,84.73,Two Year,Fiber Optic,Credit Card,No
+2388-ZPDAT,Male,0,27,86.26,One Year,Fiber Optic,Mailed Check,Yes
+2100-AEENW,Male,0,43,34.46,One Year,No,Electronic Check,No
+1781-HDGTS,Female,0,3,48.22,Month-to-month,DSL,Mailed Check,Yes
+5782-VDSIU,Female,0,8,58.49,One Year,Fiber Optic,Bank Transfer,No
+1502-NVJPE,Male,0,10,49.86,Month-to-month,DSL,Mailed Check,Yes
+2050-FZBMM,Male,0,29,78.21,Two Year,Fiber Optic,Electronic Check,No
+5018-RSAHV,Male,0,40,38.42,One Year,DSL,Credit Card,No
+4951-BHFPW,Male,0,65,35.38,One Year,DSL,Bank Transfer,No
+3634-QWSKH,Female,1,21,81.52,Month-to-month,Fiber Optic,Credit Card,Yes
+6955-KHIZB,Male,0,24,44.09,Two Year,DSL,Credit Card,No
+3383-FUUZS,Female,0,60,40.32,Month-to-month,DSL,Bank Transfer,No
+5635-HNXPL,Male,0,26,65.07,Month-to-month,DSL,Mailed Check,No
+2079-ZXSRI,Female,0,9,53.06,One Year,DSL,Bank Transfer,No
+2473-YTLBJ,Male,1,20,27.21,Month-to-month,No,Electronic Check,Yes
+1419-YLIDI,Female,0,56,89.62,Two Year,Fiber Optic,Credit Card,No
+2340-NVYRF,Female,0,36,25.96,Month-to-month,No,Credit Card,No
+2361-TPOPH,Female,0,36,66.55,Month-to-month,Fiber Optic,Bank Transfer,No
+2292-WKYGQ,Male,0,22,18.25,Two Year,No,Bank Transfer,No
+9625-VWSYM,Female,0,1,83.78,Month-to-month,Fiber Optic,Mailed Check,Yes
+9494-WVVAP,Male,0,69,82.5,Month-to-month,Fiber Optic,Credit Card,No
+9953-CWJSE,Female,0,37,80.36,Month-to-month,Fiber Optic,Electronic Check,Yes
+8750-NCMMJ,Female,0,72,61.35,Month-to-month,Fiber Optic,Electronic Check,No
+1577-FHDYL,Male,0,13,84.76,One Year,Fiber Optic,Mailed Check,Yes
+1430-HGNWS,Female,0,43,44.22,Month-to-month,DSL,Credit Card,No
+9493-VMUAS,Female,1,37,52.2,Two Year,DSL,Mailed Check,No
+9635-ADJCT,Male,0,25,65.04,One Year,Fiber Optic,Electronic Check,Yes
+9168-CFFWY,Female,0,21,98.59,Month-to-month,Fiber Optic,Credit Card,No
+8126-APXEI,Female,0,41,47.97,One Year,DSL,Credit Card,No
+3793-MOLEE,Female,0,42,69.99,One Year,Fiber Optic,Electronic Check,No
+6790-RLCZY,Female,0,42,82.75,Month-to-month,Fiber Optic,Bank Transfer,No
+5080-SRAYX,Male,0,2,32.3,Month-to-month,No,Credit Card,Yes
+2892-BAGKK,Female,0,68,52.61,Month-to-month,DSL,Bank Transfer,No
+3015-RQBGG,Female,0,8,33.06,One Year,DSL,Mailed Check,No
+1565-UCLCK,Female,0,61,35.71,One Year,No,Mailed Check,No
+5412-LYDYP,Female,0,14,70.86,Month-to-month,Fiber Optic,Mailed Check,Yes
+7739-RDVFU,Female,0,21,44.81,One Year,DSL,Mailed Check,No
+8342-ACEVQ,Female,0,24,18.25,One Year,No,Bank Transfer,No
+2741-ICZMC,Female,0,50,69.43,One Year,Fiber Optic,Bank Transfer,No
+5023-OMSVP,Female,0,45,69.36,One Year,Fiber Optic,Mailed Check,No
+8825-GMDIJ,Male,0,64,27.41,Month-to-month,No,Bank Transfer,No
+1232-GOHSK,Male,0,64,18.25,Two Year,No,Electronic Check,No
+1233-PWMHI,Male,0,26,55.54,One Year,Fiber Optic,Bank Transfer,No
+1889-PJXLY,Male,1,32,47.93,Two Year,DSL,Electronic Check,No
+1731-LJRRD,Female,0,57,41.99,Month-to-month,DSL,Credit Card,No
+8624-GRHKG,Female,0,53,36.26,Month-to-month,DSL,Electronic Check,No
+9232-HCQBO,Male,0,33,46.05,Month-to-month,DSL,Electronic Check,No
+6229-RPTVD,Male,0,52,53.64,Month-to-month,Fiber Optic,Mailed Check,No
+3949-FZKZQ,Male,1,18,29.45,One Year,No,Credit Card,No
+2115-CMVCP,Female,1,35,19.81,Month-to-month,No,Credit Card,Yes
+8313-OEPPQ,Female,0,12,71.79,Two Year,Fiber Optic,Credit Card,No
+9090-WCTMV,Male,0,51,86.43,One Year,Fiber Optic,Mailed Check,No
+6403-GFILO,Male,0,10,38.57,One Year,DSL,Credit Card,No
+4891-CJASS,Male,0,52,48.1,Month-to-month,DSL,Credit Card,No
+3102-WMLAS,Male,0,34,43.45,Two Year,DSL,Mailed Check,No
+2884-XPYWW,Male,0,67,113.59,Two Year,Fiber Optic,Electronic Check,No
+7747-OPKXF,Female,0,39,50.86,One Year,DSL,Mailed Check,No
+3186-COAGA,Male,0,8,18.25,Month-to-month,No,Bank Transfer,Yes
+5656-IZWMK,Female,0,29,96.03,Month-to-month,Fiber Optic,Bank Transfer,Yes
+7539-VTWSQ,Male,0,22,57.52,Month-to-month,DSL,Electronic Check,Yes
