@@ -1,4 +1,5 @@
 import random
+import numpy as np
 def fitness(x):
     return x**2
 n = int(input("Population size:"))
@@ -35,4 +36,6 @@ for gen in range(1,g+1):
     chromosomes.sort(key=fitness, reverse=True)
     chromosomes = chromosomes[:n]
     best = max(chromosomes,key=fitness)
+    avg = np.mean(fitness(np.array(chromosomes)))
     print(f"Generation {gen} with best fitness = {fitness(best)}")
+    print("Avg Fitness:",avg)
